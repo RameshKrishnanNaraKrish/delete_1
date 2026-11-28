@@ -1,0 +1,101 @@
+commit 79f711367116cd10ed58f7b5d388cf3399044ebc
+Merge: 28c856ca21 452196d785
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Fri Nov 27 17:48:05 2026 +0000
+
+    Merge pull request #22190 from adfoster-r7/add-additional-coderabbit-config
+    
+    Add additional coderabbit config
+
+ .coderabbit.yaml | 230 +++++++++++++++++++++++++++++++++++++++++++++++++++----
+ 1 file changed, 214 insertions(+), 16 deletions(-)
+
+commit 452196d785a5d836d32402a76a5af19bd7c156aa
+Author: adfoster-r7 <adfoster-r7@github>
+Date:   Fri Nov 27 15:17:55 2026 +0000
+
+    Add additional coderabbit config
+
+ .coderabbit.yaml | 230 +++++++++++++++++++++++++++++++++++++++++++++++++++----
+ 1 file changed, 214 insertions(+), 16 deletions(-)
+
+commit 28c856ca21ac307a61589dae6a173dfc2003a235
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Fri Nov 27 11:14:05 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 74e37864dc66c5aa670e16a36aa0d18f6bbfeb3d
+Merge: 251027d262 ce133d6c44
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Fri Nov 27 11:04:41 2026 +0000
+
+    Merge pull request #22189 from asimawdah/fix-golden-ticket-sid-option-22183
+    
+    [Post] Fix Golden Ticket SID option registration
+
+ modules/post/windows/escalate/golden_ticket.rb     |  2 +-
+ .../post/windows/escalate/golden_ticket_spec.rb    | 43 ++++++++++++++++++++++
+ 2 files changed, 44 insertions(+), 1 deletion(-)
+
+commit ce133d6c44e5d508fb530d798e2d2950378f6d1b
+Author: Asim Awdah <asimawdah.developer@gmail.com>
+Date:   Fri Nov 27 13:19:43 2026 +0300
+
+    Fix qualified failure constant in Golden Ticket spec
+
+ spec/modules/post/windows/escalate/golden_ticket_spec.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 17c592b70f10f05a7aaad48ab5d3643dd70d9ad8
+Author: Asim Awdah <asimawdah.developer@gmail.com>
+Date:   Fri Nov 27 12:06:14 2026 +0300
+
+    Improve Golden Ticket SID regression test
+
+ spec/modules/post/windows/escalate/golden_ticket_spec.rb | 7 ++++---
+ 1 file changed, 4 insertions(+), 3 deletions(-)
+
+commit 4045d02248ccd38dd3cfb41b508a2d431fb0aeae
+Author: Asim Awdah <asimawdah.developer@gmail.com>
+Date:   Fri Nov 27 12:05:01 2026 +0300
+
+    Add Golden Ticket SID option regression specs
+
+ .../post/windows/escalate/golden_ticket_spec.rb    | 42 ++++++++++++++++++++++
+ 1 file changed, 42 insertions(+)
+
+commit 909c95913d7438c5258cbc2bf16e4b4fc5abd0f2
+Author: Asim Awdah <asimawdah.developer@gmail.com>
+Date:   Fri Nov 27 12:04:41 2026 +0300
+
+    Fix Golden Ticket SID option registration
+    
+    See #22183
+
+ modules/post/windows/escalate/golden_ticket.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 251027d26210b6d92820dc33a08173662c639905
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Fri Nov 27 00:19:57 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 1a629a11f46edeacd4f28358ff22237af6699373
+Merge: ab00b9e7e0 4254018eeb
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Fri Nov 27 00:07:44 2026 +0000
+
+    Merge pull request #22103 from vjsir830/fix-pwnkit-checkcode-19590
+    
+    Fix PwnKit check module to return CheckCode::Appears (Resolves #19590)
+
+ modules/exploits/linux/local/cve_2021_4034_pwnkit_lpe_pkexec.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
