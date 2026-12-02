@@ -1,0 +1,185 @@
+commit 75b0df5d56678df229b8a09c311269d8d3783105
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Tue Dec 1 23:47:24 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 07261027b88e16daad1a8640368e070abaa6208d
+Merge: 6dc9497977 dbbbd0395f
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Tue Dec 1 23:38:28 2026 +0000
+
+    Merge pull request #22194 from urvalkheni/fix/commvault-guid-extraction-only
+    
+    Fix Commvault GUID and check flow handling
+
+ .../commvault_rce_cve_2025_57790_cve_2025_57791.rb | 19 +++----
+ ...vault_rce_cve_2025_57790_cve_2025_57791_spec.rb | 65 ++++++++++++++++++++++
+ 2 files changed, 74 insertions(+), 10 deletions(-)
+
+commit 6dc94979774a93937d058a338d64a39a2126ea71
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Tue Dec 1 17:35:52 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 123 ++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 123 insertions(+)
+
+commit 7bb6e05b0ef19fc9050bb1034bab28205a1a0899
+Merge: ff79155129 801bec86a8
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Tue Dec 1 17:23:23 2026 +0000
+
+    Merge pull request #21696 from zoomdbz/module/aem-forms-ognl-rce-cve-2025-54253
+    
+    Add Adobe AEM Forms JEE devMode OGNL injection RCE module
+
+ .../multi/http/adobe_aem_forms_debug_ognl_rce.md   |  85 +++++++++++++
+ .../multi/http/adobe_aem_forms_debug_ognl_rce.rb   | 132 +++++++++++++++++++++
+ 2 files changed, 217 insertions(+)
+
+commit ff79155129b037fd4f9f8c561867d9980a8bb0e5
+Merge: 3ae56a764d a7765ef268
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Tue Dec 1 17:13:56 2026 +0000
+
+    Merge pull request #22165 from Mayur021/s2-067-cve-2024-53677
+    
+    Add Apache Struts 2 S2-067 (CVE-2024-53677) file upload traversal exploit
+
+ ..._struts2_fileupload_traversal_cve_2024_53677.md |  84 +++++++++++
+ ..._struts2_fileupload_traversal_cve_2024_53677.rb | 159 +++++++++++++++++++++
+ 2 files changed, 243 insertions(+)
+
+commit 3ae56a764dfb806461cc5aeec2d24c125c285e0b
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Tue Dec 1 16:21:25 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 938b819dd920457dcdc45c86b8286991b33532d0
+Merge: 1ffe2b3c9a 88016b3da9
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Tue Dec 1 16:11:14 2026 +0000
+
+    Merge pull request #22188 from Aaditya1273/fix/dns-static-hostname-trailing-dot
+    
+    Strip trailing dot on static hostname get/delete
+
+ lib/rex/proto/dns/static_hostnames.rb           | 19 ++++++++++++++++---
+ spec/lib/rex/proto/dns/static_hostnames_spec.rb | 22 ++++++++++++++++++++++
+ 2 files changed, 38 insertions(+), 3 deletions(-)
+
+commit 1ffe2b3c9a37d91978856982a61960c23ff38653
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Tue Dec 1 14:58:17 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ modules/payloads/singles/php/meterpreter_reverse_tcp.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit fe548b18e51e72b771c2c5d7e173e49e3f0102a2
+Merge: d3bbc7f3d1 f77318b714
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Tue Dec 1 14:48:50 2026 +0000
+
+    Merge pull request #22187 from Aaditya1273/fix/dns-valid-wildcard-case-and-single-label
+    
+    Accept case-insensitive and single-label DNS wildcards
+
+ lib/rex/proto/dns/upstream_rule.rb           |  9 +++++++-
+ spec/lib/rex/proto/dns/upstream_rule_spec.rb | 31 ++++++++++++++++++++++++++++
+ 2 files changed, 39 insertions(+), 1 deletion(-)
+
+commit d3bbc7f3d1af86e6d3039639a4abc361c4abb69b
+Merge: c633690ad6 2e8e341a89
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Tue Dec 1 14:40:36 2026 +0000
+
+    Merge pull request #22202 from kx7m2qd/bump-metasploit-payloads-2.0.259
+    
+    Bump metasploit-payloads to 2.0.259
+
+ Gemfile.lock                 | 4 ++--
+ metasploit-framework.gemspec | 2 +-
+ 2 files changed, 3 insertions(+), 3 deletions(-)
+
+commit c633690ad6a3ef5dfb42cd62f3a8a086e50741d7
+Merge: 36a0d78866 b8f66f3aeb
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Tue Dec 1 14:14:36 2026 +0000
+
+    Merge pull request #22184 from l1ve709/fix/initialize-console-file-output
+    
+    Initialize settings for console file output
+
+ lib/rex/ui/text/output/file.rb           |  1 +
+ spec/lib/rex/ui/text/output/file_spec.rb | 23 +++++++++++++++++++++++
+ 2 files changed, 24 insertions(+)
+
+commit 36a0d78866472b2b814100e8083d67c329f823f9
+Merge: 6a1e474e53 d938ad6643
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Tue Dec 1 13:22:27 2026 +0000
+
+    Merge pull request #22175 from l1ve709/fix/preserve-unreadable-config
+    
+    Preserve configuration when reads fail
+
+ lib/msf/base/config.rb                             | 10 +--
+ lib/msf/core/data_store.rb                         |  2 +-
+ lib/msf/core/feature_manager.rb                    |  2 +-
+ lib/msf/ui/console/command_dispatcher/core.rb      | 18 ++---
+ lib/msf/ui/console/driver.rb                       |  6 +-
+ lib/rex/parser/ini.rb                              |  7 +-
+ plugins/session_notifier.rb                        | 19 ++---
+ spec/lib/msf/base/config_spec.rb                   | 64 +++++++++++++++++
+ spec/lib/msf/core/data_store_spec.rb               | 18 +++++
+ spec/lib/msf/core/feature_manager_spec.rb          | 82 ++++++++++++++++++++--
+ .../console/command_dispatcher/save_config_spec.rb | 28 ++++++++
+ spec/lib/rex/parser/ini_spec.rb                    | 28 ++++++++
+ spec/plugins/session_notifier_spec.rb              | 68 ++++++++++++++++++
+ 13 files changed, 311 insertions(+), 41 deletions(-)
+
+commit 6a1e474e537e5858e919807758e1b61e1137e71c
+Merge: 750465dee3 097939a926
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Tue Dec 1 11:18:56 2026 +0000
+
+    Merge pull request #22077 from Yeagerist0/rservices-privileged-port-in-use
+    
+    Fix rlogin_login stopping after the first failed password
+
+ lib/msf/core/auxiliary/rservices.rb | 5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+
+commit 750465dee3696f3a919211a909fca41da09c50e2
+Merge: 15bef6ffba c61dbbb1ce
+Author: cgranleese-r7 <69522014+cgranleese-r7@users.noreply.github.com>
+Date:   Tue Dec 1 08:55:29 2026 +0000
+
+    Merge pull request #22088 from Yeagerist0/fix/reference-link-redirect-results
+    
+    Check the final response when validating reference-link redirects
+
+ spec/tools/dev/detect_dead_reference_links_spec.rb | 291 +++++++++++++++++++++
+ tools/dev/detect_dead_reference_links.rb           | 116 ++++++--
+ 2 files changed, 389 insertions(+), 18 deletions(-)
+
+commit 2e8e341a8957da28fe64f490e8bd79f124110b28
+Author: karandeep <240281788+kx7m2qd@users.noreply.github.com>
+Date:   Mon Nov 30 16:29:39 2026 +0530
+
+    Bump metasploit-payloads to 2.0.259
+
+ Gemfile.lock                 | 4 ++--
+ metasploit-framework.gemspec | 2 +-
+ 2 files changed, 3 insertions(+), 3 deletions(-)
