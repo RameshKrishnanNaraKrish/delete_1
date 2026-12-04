@@ -1,0 +1,198 @@
+commit 519b99acb64b349012d1c42bd71734b12b5e644e
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Thu Dec 3 23:22:50 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 60 +++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 60 insertions(+)
+
+commit fa5480cd34b71f19ac48c29fd388edc86eb2f8ca
+Merge: 7663004b6b 1d15b83439
+Author: bwatters-r7 <bwatters-r7@github>
+Date:   Thu Dec 3 17:13:58 2026 -0600
+
+    Merge pull request #22197 from elcnqlyv/olivetin-command-injection-cve-2026-27626
+    
+    Add OliveTin action argument command injection exploit (CVE-2026-27626)
+
+ .../http/olivetin_action_command_injection.md      | 126 ++++++++++++++
+ .../http/olivetin_action_command_injection.rb      | 191 +++++++++++++++++++++
+ 2 files changed, 317 insertions(+)
+
+commit 7663004b6b908e9780d2a9220e22910110b97691
+Merge: 04245b4d9f f006ef4359
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Thu Dec 3 19:23:51 2026 +0000
+
+    Merge pull request #22141 from Ghxstsec/harden/create-process-escape-newlines
+    
+    Quote newlines in create_process argument escaping
+
+ lib/msf/base/sessions/unix_escaping.rb                   | 2 +-
+ lib/msf/base/sessions/windows_escaping.rb                | 9 +++++++++
+ spec/lib/msf/base/sessions/command_shell_unix_spec.rb    | 8 ++++++++
+ spec/lib/msf/base/sessions/command_shell_windows_spec.rb | 7 +++++++
+ 4 files changed, 25 insertions(+), 1 deletion(-)
+
+commit 04245b4d9fad2dcad20a265150b045e8753992ad
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Thu Dec 3 19:06:15 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 592 +++++++++++++++++++++---------------------
+ 1 file changed, 296 insertions(+), 296 deletions(-)
+
+commit eb48526c0208188e893cfd1a4fe7256cbd049610
+Merge: bd0424b801 1a31e1d108
+Author: bwatters-r7 <bwatters-r7@github>
+Date:   Thu Dec 3 12:57:55 2026 -0600
+
+    Merge pull request #21985 from Aaditya1273/fix/certutil-https-fetch-error-20453
+    
+    Fix misleading HTTPS error in certutil fetch payload
+
+ lib/msf/core/payload/adapter/fetch.rb              |  8 +--
+ lib/msf/core/payload/adapter/fetch/https.rb        | 13 +++++
+ lib/msf/core/payload/adapter/fetch/server/https.rb | 26 +++++++++-
+ modules/payloads/adapters/cmd/windows/https/x64.rb |  3 +-
+ modules/payloads/adapters/cmd/windows/https/x86.rb |  3 +-
+ spec/lib/msf/core/payload/adapter/fetch_spec.rb    | 58 ++++++++++++++++++++++
+ .../payloads/adapters/cmd/linux/https/x64_spec.rb  |  5 ++
+ .../adapters/cmd/windows/https/x64_spec.rb         |  5 +-
+ .../adapters/cmd/windows/https/x86_spec.rb         |  5 +-
+ 9 files changed, 111 insertions(+), 15 deletions(-)
+
+commit bd0424b801cceaf42fe9504eb8184aa911e5f883
+Merge: 6998370ee9 9b9eaf910e
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Thu Dec 3 17:42:05 2026 +0000
+
+    Merge pull request #22216 from Aaditya1273/fix/amqp-raise-invalid-frame
+    
+    Raise InvalidFrameError on AMQP frame size mismatch
+
+ lib/rex/proto/amqp/version_0_9_1/client.rb         |  2 +-
+ .../rex/proto/amqp/version_0_9_1/client_spec.rb    | 34 ++++++++++++++++++++++
+ 2 files changed, 35 insertions(+), 1 deletion(-)
+
+commit 6998370ee9c8181195939dfd5843b2ed62129ec4
+Merge: 2026a89450 d9876b3b3d
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Thu Dec 3 17:40:35 2026 +0000
+
+    Merge pull request #22217 from Aaditya1273/fix/steam-a2s-mac-environme
+    
+    Decode Steam 'm' environment byte as Mac
+
+ lib/rex/proto/steam/message.rb           |  3 +--
+ spec/lib/rex/proto/steam/message_spec.rb | 13 +++++++++++++
+ 2 files changed, 14 insertions(+), 2 deletions(-)
+
+commit d9876b3b3d5362cbf11b6735f55e7656d983e88d
+Author: Aaditya1273 <aadityaiitian1515@gmail.com>
+Date:   Thu Dec 3 21:45:22 2026 +0530
+
+    Decode Steam 'm' environment byte as Mac
+    
+    In a2s_info_decode the environment case had an empty `when 109 # m`
+    branch, so a server reporting environment byte 'm' (0x6d) produced a nil
+    environment instead of 'Mac'. Both 'm' and the legacy 'o' denote Mac in
+    the A2S_INFO specification, and the adjacent `when 111 # o` branch
+    already sets 'Mac'.
+    
+    Fold the 'm' byte into the Mac branch so both map to 'Mac'. Adds a spec
+    asserting the 'm' environment byte decodes as Mac.
+
+ lib/rex/proto/steam/message.rb           |  3 +--
+ spec/lib/rex/proto/steam/message_spec.rb | 13 +++++++++++++
+ 2 files changed, 14 insertions(+), 2 deletions(-)
+
+commit 9b9eaf910ee316fad6fa54509035f580b20539c9
+Author: Aaditya1273 <aadityaiitian1515@gmail.com>
+Date:   Thu Dec 3 21:21:32 2026 +0530
+
+    Raise InvalidFrameError on AMQP frame size mismatch
+    
+    Rex::Proto::Amqp::Version091::Client#recv_frame built an
+    Error::InvalidFrameError when the received body did not match the
+    advertised frame size but never raised it, so execution fell through and
+    parsed a truncated or incorrect body into a frame instead of erroring.
+    
+    Raise the exception, matching the sibling Rex::TimeoutError guard in the
+    same block and the equivalent Thrift client (which does
+    raise Error::InvalidFrameError.new). Adds a spec covering the
+    size-mismatch path. InvalidFrameError had no other use site, so nothing
+    depended on the swallowed-exception fall-through.
+
+ lib/rex/proto/amqp/version_0_9_1/client.rb         |  2 +-
+ .../rex/proto/amqp/version_0_9_1/client_spec.rb    | 34 ++++++++++++++++++++++
+ 2 files changed, 35 insertions(+), 1 deletion(-)
+
+commit 1a31e1d108b302904696331bcb76c5757e91eb85
+Author: Aaditya1273 <aadityaiitian1515@gmail.com>
+Date:   Thu Dec 3 21:10:19 2026 +0530
+
+    Fix TNFTP https spec under cert validation guard
+    
+    The "omits FTPSSLNOVERIFY when FETCH_CHECK_CERT is true" example set
+    FETCH_CHECK_CERT true but no FetchSSLCert, so validate_fetch_certificate
+    (now run from generate_fetch_commands) fail_with'd on the missing cert
+    and the command was never generated - the one CI failure.
+    
+    This example is about the tnftp command's FTPSSLNOVERIFY flag, not cert
+    validation, so model an external trusted HTTPS server by setting
+    FetchHandlerDisable, where validate_fetch_certificate intentionally skips
+    the built-in-cert requirement. The example then exercises the tnftp
+    command and asserts FTPSSLNOVERIFY is omitted when the cert is checked.
+
+ spec/modules/payloads/adapters/cmd/linux/https/x64_spec.rb | 5 +++++
+ 1 file changed, 5 insertions(+)
+
+commit 2026a89450043ff946468d1fc6aa017f70d46182
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Thu Dec 3 12:44:59 2026 +0000
+
+    Bump version of framework to 6.5.15
+
+ Gemfile.lock                        | 2 +-
+ LICENSE_GEMS                        | 4 ++--
+ lib/metasploit/framework/version.rb | 2 +-
+ 3 files changed, 4 insertions(+), 4 deletions(-)
+
+commit 788477458d38d49f4e98ac28cdeb61e28a5a375b
+Merge: 9dac7347a9 42b3184023
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Thu Dec 3 11:27:56 2026 +0000
+
+    Merge pull request #21869 from prithvee07/fix/security-scan-findings
+    
+    Fix SNMP MIB eval/shell injection, ZIP path traversal, and RPC pre-auth resource exhaustion
+
+ AGENTS.md                                          |  4 ++
+ .../How-To-Use-Plugins.md                          | 33 +++++++++
+ lib/msf/core/rpc/v10/service.rb                    | 34 ++++++++-
+ lib/rex/proto/http/packet.rb                       | 30 ++++++++
+ lib/rex/proto/http/server.rb                       | 33 +++++----
+ lib/snmp/mib.rb                                    | 83 +++++-----------------
+ msfrpcd                                            |  8 +++
+ plugins/msgrpc.rb                                  |  6 +-
+ spec/lib/msf/core/rpc/v10/service_spec.rb          | 51 +++++++++++++
+ spec/lib/rex/proto/http/packet_spec.rb             | 69 ++++++++++++++++++
+ spec/lib/snmp/mib_spec.rb                          | 23 ++++++
+ .../db_manager/import/metasploit_framework/zip.rb  | 66 +++++++++++++++--
+ 12 files changed, 352 insertions(+), 88 deletions(-)
+
+commit 42b3184023b2f7524bb5c8ac58903a026aa7bedd
+Author: adfoster-r7 <adfoster-r7@github>
+Date:   Wed Dec 2 18:16:36 2026 +0000
+
+    Add additional tests
+
+ lib/msf/core/rpc/v10/service.rb                    | 14 ++++++++++
+ lib/rex/proto/http/packet.rb                       | 27 +++++++++++++------
+ lib/rex/proto/http/server.rb                       |  7 ++++-
+ spec/lib/rex/proto/http/packet_spec.rb             | 31 ++++++++++++++++++++++
+ .../db_manager/import/metasploit_framework/zip.rb  | 16 ++++++++---
+ 5 files changed, 83 insertions(+), 12 deletions(-)
