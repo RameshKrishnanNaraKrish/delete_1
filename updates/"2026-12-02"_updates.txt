@@ -1,0 +1,68 @@
+commit 325d6aad7ff48aa548cf62bd0b91c0bc3a1fec85
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Fri Dec 4 22:11:10 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 69 +++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 69 insertions(+)
+
+commit 18e90fcdd76aa837dc33dc38bbe4f468851e918e
+Merge: bfd38dd730 2e70aab1bc
+Author: bwatters-r7 <bwatters-r7@github>
+Date:   Fri Dec 4 16:01:56 2026 -0600
+
+    Merge pull request #22207 from Crypto-Cat/exploit/geoserver-wfs-hsqldb-rce
+    
+    Add GeoServer WFS and HSQLDB unauthenticated RCE
+
+ data/exploits/CVE-2026-129242/payload.properties   |   5 +
+ data/exploits/CVE-2026-129242/payload.script       |  53 ++
+ .../multi/http/geoserver_wfs_hsqldb_unauth_rce.md  | 147 ++++
+ .../exploits/CVE-2026-129242/CommandTranslet.java  | 333 +++++++
+ .../exploits/CVE-2026-129242/GeneratePayload.java  |  83 ++
+ external/source/exploits/CVE-2026-129242/README.md |  89 ++
+ .../multi/http/geoserver_wfs_hsqldb_unauth_rce.rb  | 963 +++++++++++++++++++++
+ 7 files changed, 1673 insertions(+)
+
+commit bfd38dd7300d821428cb98bb9bc13eae03c7c43a
+Merge: 519b99acb6 0624f8a3ac
+Author: bwatters-r7 <bwatters-r7@github>
+Date:   Fri Dec 4 15:44:40 2026 -0600
+
+    Merge pull request #22220 from Aaditya1273/fix/fetch-wget-honor-check-cert
+    
+    Honor FETCH_CHECK_CERT in wget fetch commands
+
+ lib/msf/core/payload/adapter/fetch.rb           |  7 +-
+ lib/msf/core/payload/adapter/fetch/pipe.rb      |  6 +-
+ spec/lib/msf/core/payload/adapter/fetch_spec.rb | 89 +++++++++++++++++++++++++
+ 3 files changed, 100 insertions(+), 2 deletions(-)
+
+commit 2e70aab1bce64d28a4170a35b6a62295bf2dc64b
+Author: Crypto-Cat <12751872+Crypto-Cat@users.noreply.github.com>
+Date:   Fri Dec 4 13:28:35 2026 +0000
+
+    Track GeoServer session before validation
+
+ modules/exploits/multi/http/geoserver_wfs_hsqldb_unauth_rce.rb | 5 ++++-
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+
+commit 49e6a779def1da4e30a44f4fb59ad5bc93760de9
+Author: Crypto-Cat <12751872+Crypto-Cat@users.noreply.github.com>
+Date:   Fri Dec 4 11:13:58 2026 +0000
+
+    Remove module-specific RSpec coverage
+
+ external/source/exploits/CVE-2026-129242/README.md |   2 +-
+ .../http/geoserver_wfs_hsqldb_unauth_rce_spec.rb   | 667 ---------------------
+ 2 files changed, 1 insertion(+), 668 deletions(-)
+
+commit e2d614c9a54ba0ef95ca116f369ef235512dd0e7
+Author: I-am-Krish <krishnashisdas7@gmail.com>
+Date:   Fri Dec 4 09:20:03 2026 +0530
+
+    Fix Craft CMS HTTP 414 failure reporting
+
+ .../exploits/linux/http/craftcms_preauth_rce_cve_2025_32432.rb   | 9 ++++-----
+ 1 file changed, 4 insertions(+), 5 deletions(-)
