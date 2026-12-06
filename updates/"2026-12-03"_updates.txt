@@ -1,0 +1,21 @@
+commit a7c9aaf27e4b85605eacf46c78a4c52980f204e6
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Sat Dec 5 01:13:10 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 1e44c89f3eb184e837e86c5b02bc7fa3337b0c90
+Merge: 325d6aad7f e2d614c9a5
+Author: bwatters-r7 <bwatters-r7@github>
+Date:   Fri Dec 4 19:03:34 2026 -0600
+
+    Merge pull request #22150 from I-am-Krish/fix/craftcms-414-diagnostic-22144
+    
+    Report Craft CMS trigger requests rejected with HTTP 414
+
+ .../http/craftcms_preauth_rce_cve_2025_32432.rb    |  9 ++-
+ .../craftcms_preauth_rce_cve_2025_32432_spec.rb    | 71 ++++++++++++++++++++++
+ 2 files changed, 79 insertions(+), 1 deletion(-)
