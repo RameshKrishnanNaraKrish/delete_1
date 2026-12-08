@@ -1,0 +1,21 @@
+commit f3aa1b020bf16cf35e7668bcc2b912cd9368a503
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Mon Dec 7 23:17:35 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 0edf7dbb5568b1774266c5337653d57e6c997254
+Merge: a7c9aaf27e 371ba57991
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Mon Dec 7 16:08:57 2026 -0700
+
+    Merge pull request #21934 from Pushpenderrathore/feature/ipv6-ra-rdnss-cleanup-withdrawal
+    
+    Withdraw the rogue RDNSS advertisement on cleanup in ipv6_ra_dns_takeover
+
+ .../auxiliary/spoof/ipv6/ipv6_ra_dns_takeover.rb   | 52 +++++++++++++++++++++-
+ .../spoof/ipv6/ipv6_ra_dns_takeover_spec.rb        | 49 ++++++++++++++++++++
+ 2 files changed, 99 insertions(+), 2 deletions(-)
