@@ -1,0 +1,193 @@
+commit fa1d3a087a79be950e941687e0e865d55bf919c8
+Merge: 0bc25f4442 a14facaa54
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Tue Dec 8 16:56:34 2026 -0700
+
+    Merge pull request #21729 from eve0805/feature/kerberos-service-auth-trace
+    
+    Add Kerberos service authentication tracing
+
+ lib/msf/core/exploit/remote/kerberos/client.rb     |   2 +-
+ .../remote/kerberos/service_authenticator/base.rb  | 288 +++++++++++++-
+ .../kerberos/service_authenticator/options.rb      |   2 +-
+ lib/rex/proto/kerberos/gss_token_parser.rb         |  67 ++++
+ .../proto/kerberos/kerberos_logger_subscriber.rb   | 262 ++++---------
+ .../kerberos/kerberos_readable_text_presenter.rb   |  46 ++-
+ lib/rex/proto/kerberos/kerberos_subscriber.rb      |  21 +
+ .../proto/kerberos/kerberos_trace_serializer.rb    | 180 +++++++++
+ .../service_authentication_trace_presenter.rb      | 436 +++++++++++++++++++++
+ spec/lib/msf/base/serializer/readable_text_spec.rb |   4 +-
+ .../kerberos/service_authenticator/base_spec.rb    | 242 ++++++++++++
+ .../rex/proto/kerberos/gss_token_parser_spec.rb    | 132 +++++++
+ .../kerberos/kerberos_logger_subscriber_spec.rb    | 321 +++++++++++++++
+ .../kerberos/kerberos_trace_serializer_spec.rb     |  42 ++
+ .../service_authentication_trace_presenter_spec.rb | 121 ++++++
+ 15 files changed, 1959 insertions(+), 207 deletions(-)
+
+commit c3658cc94c02a52894a93899d4fb153c4f382586
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Tue Dec 8 15:40:19 2026 -0700
+
+    Apply suggestion from @jheysel-r7
+
+ modules/auxiliary/gather/docmost_fileread_cve_2025_57231.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 0bc25f44423ffe5ed537cff2c4329455fafb74fa
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Tue Dec 8 22:35:09 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 67 +++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 67 insertions(+)
+
+commit 6400eba85696e7bfe7bf2a942a0a3544937e4c1e
+Merge: f2f7ab298a 6661c0da9e
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Tue Dec 8 15:26:28 2026 -0700
+
+    Merge pull request #22005 from adilalperenciftci/kerberloss-cve-2026-25177
+    
+    Add KerberLoss (CVE-2026-25177) Active Directory SPN confusion auxiliary module
+
+ .../modules/auxiliary/admin/ldap/kerberloss.md     | 168 ++++++++++
+ modules/auxiliary/admin/ldap/kerberloss.rb         | 342 +++++++++++++++++++++
+ .../auxiliary/admin/ldap/kerberloss_spec.rb        | 296 ++++++++++++++++++
+ 3 files changed, 806 insertions(+)
+
+commit 1ccfc4d45e6bd7eb73db991134123574f5198e08
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Tue Dec 8 15:13:13 2026 -0700
+
+    Update modules/auxiliary/gather/docmost_fileread_cve_2025_57231.rb
+    
+    Co-authored-by: Brendan <bwatters@rapid7.com>
+
+ modules/auxiliary/gather/docmost_fileread_cve_2025_57231.rb | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit f2f7ab298abd1b3aa36ac304ba83135c27283f0d
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Tue Dec 8 20:47:32 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 57 +++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 57 insertions(+)
+
+commit 4be4d80f034c381bdf0c9d7f763e456720d67c62
+Merge: f55370d8cb 234eee91a7
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Tue Dec 8 13:38:26 2026 -0700
+
+    Merge pull request #21593 from kenlacroix/vllm-cve-2026-54236
+    
+    Add vLLM Anthropic router info-leak scanner for CVE-2026-54236
+
+ .../scanner/http/vllm_anthropic_info_leak.md       |  93 ++++++++++
+ .../scanner/http/vllm_anthropic_info_leak.rb       | 189 +++++++++++++++++++++
+ 2 files changed, 282 insertions(+)
+
+commit f55370d8cb5d15cf360b39de37de6edfcbda7795
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Tue Dec 8 20:35:25 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 46 +++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 46 insertions(+)
+
+commit b66ef14e95d9b24341233f89b9d712372bb5d31f
+Merge: 5dd713caad 9612944b84
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Tue Dec 8 13:26:37 2026 -0700
+
+    Merge pull request #21446 from h00die/terminal_save_state
+    
+    Terminal save state
+
+ .../modules/post/osx/gather/terminal_save_state.md | 146 ++++++
+ modules/post/osx/gather/terminal_save_state.rb     | 565 +++++++++++++++++++++
+ 2 files changed, 711 insertions(+)
+
+commit 234eee91a71e6d70db6949fd49f399f2f31ad017
+Author: jheysel-r7 <jack_heysel@rapid7.com>
+Date:   Tue Dec 8 12:54:33 2026 -0700
+
+    Improve data and res validation
+
+ modules/auxiliary/scanner/http/vllm_anthropic_info_leak.rb | 13 +++++++++++--
+ 1 file changed, 11 insertions(+), 2 deletions(-)
+
+commit a14facaa54556c1aa8b19b96068cb3e8bb790635
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Tue Dec 8 11:49:34 2026 -0700
+
+    Update lib/msf/core/exploit/remote/kerberos/service_authenticator/base.rb
+    
+    Co-authored-by: coderabbitai[bot] <136622811+coderabbitai[bot]@users.noreply.github.com>
+
+ .../remote/kerberos/service_authenticator/base.rb        | 16 +++++++++++++++-
+ 1 file changed, 15 insertions(+), 1 deletion(-)
+
+commit 190e11231e5c868a2c1a16e4530261873ad7471c
+Author: jheysel-r7 <jack_heysel@rapid7.com>
+Date:   Tue Dec 8 11:48:43 2026 -0700
+
+    Fixed linting freeze issue and service reporting
+
+ .../auxiliary/scanner/http/vllm_anthropic_info_leak.rb  | 17 ++++++++++-------
+ 1 file changed, 10 insertions(+), 7 deletions(-)
+
+commit eaaddd7173c6d48dc98c03c9dd2e1d820ba35885
+Author: jheysel-r7 <jack_heysel@rapid7.com>
+Date:   Tue Dec 8 11:26:32 2026 -0700
+
+    Address vLLM scanner review feedback
+
+ modules/auxiliary/scanner/http/vllm_anthropic_info_leak.rb | 12 +++++-------
+ 1 file changed, 5 insertions(+), 7 deletions(-)
+
+commit 5dd713caad7d40b6296b93fa4afc83fcbca7283c
+Merge: 950dd428f3 ecda8c3852
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Tue Dec 8 14:13:12 2026 +0000
+
+    Merge pull request #22260 from cgranleese-r7/update-websocket-dependencies
+    
+    Updates Websocket dependencies
+
+ Gemfile.lock | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit ecda8c385284b99c669ca497f89b2631a226dcb8
+Author: cgranleese-r7 <cgranleese-r7@github>
+Date:   Tue Dec 8 13:25:34 2026 +0000
+
+    Updates Websocket dependencies
+
+ Gemfile.lock | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 950dd428f366bb2776ece7d64dbfd5142c65e7f8
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Tue Dec 8 09:03:28 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 61 +++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 61 insertions(+)
+
+commit d3641fa7e999da515004ba94aa956daeaca3b905
+Merge: f3aa1b020b c96de3f5a3
+Author: cgranleese-r7 <69522014+cgranleese-r7@users.noreply.github.com>
+Date:   Tue Dec 8 08:54:29 2026 +0000
+
+    Merge pull request #22115 from Ghxstsec/add/cve-2025-8110-gogs-rce
+    
+    Add/Gogs content API symlink RCE module (CVE-2025-8110)
+
+ .../exploit/multi/http/gogs_git_symlink_rce.md     | 143 +++++++
+ .../exploits/multi/http/gogs_git_symlink_rce.rb    | 426 +++++++++++++++++++++
+ 2 files changed, 569 insertions(+)
