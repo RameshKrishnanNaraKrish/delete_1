@@ -1,0 +1,411 @@
+commit 4e75cbd1e08bff632fec0e7ea4cd53c40a64927e
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Thu Dec 10 22:15:49 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ modules/payloads/singles/windows/meterpreter_bind_named_pipe.rb      | 2 +-
+ modules/payloads/singles/windows/meterpreter_bind_tcp.rb             | 2 +-
+ modules/payloads/singles/windows/meterpreter_reverse_ipv6_tcp.rb     | 2 +-
+ modules/payloads/singles/windows/meterpreter_reverse_tcp.rb          | 2 +-
+ modules/payloads/singles/windows/x64/meterpreter_bind_named_pipe.rb  | 2 +-
+ modules/payloads/singles/windows/x64/meterpreter_bind_tcp.rb         | 2 +-
+ modules/payloads/singles/windows/x64/meterpreter_reverse_ipv6_tcp.rb | 2 +-
+ modules/payloads/singles/windows/x64/meterpreter_reverse_tcp.rb      | 2 +-
+ 8 files changed, 8 insertions(+), 8 deletions(-)
+
+commit b0cf61cdbeca16381b2ded03147a25b1ce17315a
+Merge: c3039aa3d1 cc3510b8c1
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Thu Dec 10 15:06:09 2026 -0700
+
+    Merge pull request #21685 from dledda-r7/feat/async-metsrv
+    
+    Async Mode Meterpreter
+
+ Gemfile.lock                                       |   4 +-
+ lib/msf/base/serializer/readable_text.rb           |   8 +
+ lib/msf/base/sessions/meterpreter.rb               |  14 +
+ lib/msf/core/session_compatibility.rb              |   6 +
+ lib/msf/ui/console/command_dispatcher/core.rb      |   5 +
+ lib/rex/post/meterpreter/async_result_store.rb     | 330 +++++++++++++++
+ lib/rex/post/meterpreter/async_window.rb           |  76 ++++
+ lib/rex/post/meterpreter/client.rb                 | 234 +++++++++++
+ lib/rex/post/meterpreter/client_core.rb            | 101 ++++-
+ lib/rex/post/meterpreter/core_ids.rb               |   3 +
+ lib/rex/post/meterpreter/packet.rb                 |  26 ++
+ lib/rex/post/meterpreter/packet_dispatcher.rb      |  51 ++-
+ lib/rex/post/meterpreter/ui/console.rb             |  34 +-
+ .../ui/console/command_dispatcher/core.rb          | 465 ++++++++++++++++++++-
+ metasploit-framework.gemspec                       |   2 +-
+ spec/lib/msf/base/serializer/readable_text_spec.rb |  43 ++
+ .../post/meterpreter/async_result_store_spec.rb    |  61 +++
+ spec/lib/rex/post/meterpreter/async_window_spec.rb |  72 ++++
+ spec/lib/rex/post/meterpreter/client_core_spec.rb  | 155 +++++++
+ spec/lib/rex/post/meterpreter/client_spec.rb       | 161 +++++++
+ .../rex/post/meterpreter/packet_dispatcher_spec.rb |  68 +++
+ .../ui/console/command_dispatcher/core_spec.rb     | 137 ++++++
+ .../support_matrix/generate_spec.rb                |   2 +-
+ test/modules/post/test/meterpreter.rb              |   6 +
+ 24 files changed, 2047 insertions(+), 17 deletions(-)
+
+commit cc3510b8c18dbdfe4ca4672f2138f17120aa2a15
+Author: Jack Heysel <jack_heysel@rapid7.com>
+Date:   Thu Dec 10 12:09:21 2026 -0700
+
+    Update spec for percentage of meterpreter extension commands supportted by a session
+
+ spec/tools/dev/report_generation/support_matrix/generate_spec.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit d63b4be1064c87cd61834509643b99f0bacee140
+Merge: 4be14f4e0b c3039aa3d1
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Thu Dec 10 10:56:18 2026 -0700
+
+    Merge branch 'master' into feat/async-metsrv
+
+ .coderabbit.yaml                                   |  215 ++
+ .github/workflows/command_shell_acceptance.yml     |   10 +-
+ .github/workflows/docs.yml                         |    4 +-
+ .github/workflows/ldap_acceptance.yml              |   10 +-
+ .github/workflows/lint.yml                         |    4 +-
+ .github/workflows/meterpreter_acceptance.yml       |    7 +-
+ .github/workflows/msfdb_startup.yml                |    2 +-
+ .github/workflows/mssql_acceptance.yml             |   10 +-
+ .github/workflows/mysql_acceptance.yml             |   10 +-
+ .github/workflows/postgres_acceptance.yml          |   10 +-
+ .github/workflows/shared_gem_verify_rails.yml      |   20 +
+ .../workflows/shared_meterpreter_acceptance.yml    |  253 ++-
+ .github/workflows/shared_smb_acceptance.yml        |   10 +-
+ .github/workflows/ssh_acceptance.yml               |    8 +-
+ .github/workflows/verify.yml                       |    6 +-
+ .../weekly-data-and-external-tool-updater.yml      |    4 +-
+ .rubocop.yml                                       |    8 +-
+ .ruby-version                                      |    2 +-
+ AGENTS.md                                          |    8 +-
+ CONTRIBUTING.md                                    |    8 +-
+ Dockerfile                                         |    8 +-
+ Gemfile.lock                                       |   29 +-
+ LICENSE_GEMS                                       |   16 +-
+ README.md                                          |    1 -
+ data/exploits/CVE-2026-123158/Dockerfile           |   73 +
+ data/exploits/CVE-2026-123158/docker-compose.yml   |   28 +
+ data/exploits/CVE-2026-129242/payload.properties   |    5 +
+ data/exploits/CVE-2026-129242/payload.script       |   53 +
+ db/modules_metadata_base.json                      | 2083 ++++++++++++++++----
+ docs/.ruby-version                                 |    2 +-
+ docs/Gemfile                                       |    4 +
+ docs/Gemfile.lock                                  |   10 +-
+ docs/metasploit-framework.wiki/Contact.md          |   17 +-
+ .../Contributing-to-Metasploit.md                  |    4 +-
+ .../How-To-Use-Plugins.md                          |   33 +
+ ...ting-Up-a-Metasploit-Development-Environment.md |    4 +-
+ .../http/atlassian_data_center_cve_2026_21589.md   |  664 +++++++
+ .../auxiliary/admin/http/nacos_auth_bypass.md      |  132 ++
+ .../modules/auxiliary/admin/ldap/kerberloss.md     |  168 ++
+ .../networking/cisco_snmp_callhome_cli_exec.md     |  278 +++
+ .../gather/docmost_fileread_cve_2025_57231.md      |   92 +
+ .../gather/wp_welcart_fileread_cve_2022_4140.md    |  131 ++
+ .../auxiliary/gather/zimbra_ews_mailbox_access.md  |  159 ++
+ .../http/apache_mod_http2_cve_2026_119618.md       |   87 +
+ .../scanner/http/plex_media_server_file_read.md    |  187 ++
+ .../scanner/http/vllm_anthropic_info_leak.md       |   93 +
+ .../modules/exploit/linux/http/alienvault_exec.md  |    2 +-
+ .../linux/http/beyondtrust_rs_mrs_file_upload.md   |  202 ++
+ .../http/changedetection_rce_cve_2024_32651.md     |   69 +
+ .../http/cisco_sdwan_manager_auth_bypass_rce.md    |  288 +++
+ .../linux/http/dlink_dir850l_unauth_exec.md        |    2 +-
+ .../linux/http/zimbra_admin_deployzimlet_rce.md    |  175 ++
+ .../exploit/linux/misc/jenkins_ldap_deserialize.md |    2 +-
+ .../linux/snmp/cisco_ios_xe_snmp_guestshell.md     |  445 +++++
+ .../exploit/linux/ssh/openssh_musl_crypt_bypass.md |  105 +
+ .../atlassian_confluence_rce_cve_2026_90436.md     |  206 ++
+ ...atlassian_crowd_pdkinstall_plugin_upload_rce.md |    6 +-
+ .../multi/http/geoserver_wfs_hsqldb_unauth_rce.md  |  147 ++
+ .../exploit/multi/http/gogs_git_symlink_rce.md     |  143 ++
+ .../unix/webapp/piwik_superuser_plugin_upload.md   |    2 +-
+ .../local/cve_2020_1313_system_orchestrator.md     |    2 +-
+ .../http/olivetin_action_command_injection.md      |  126 ++
+ .../multi/http/adobe_aem_forms_debug_ognl_rce.md   |   85 +
+ ..._struts2_fileupload_traversal_cve_2024_53677.md |   84 +
+ .../modules/post/osx/gather/terminal_save_state.md |  146 ++
+ .../gather/credentials/teamviewer_passwords.md     |    2 +-
+ .../exploits/CVE-2026-129242/CommandTranslet.java  |  333 ++++
+ .../exploits/CVE-2026-129242/GeneratePayload.java  |   83 +
+ external/source/exploits/CVE-2026-129242/README.md |   89 +
+ lib/metasploit/framework/login_scanner/gitlab.rb   |    4 -
+ lib/metasploit/framework/login_scanner/ipboard.rb  |    4 -
+ lib/metasploit/framework/login_scanner/jupyter.rb  |    4 -
+ .../framework/login_scanner/mybook_live.rb         |    4 -
+ .../framework/login_scanner/octopusdeploy.rb       |    4 -
+ lib/metasploit/framework/login_scanner/smh.rb      |    4 -
+ .../framework/login_scanner/sonicwall.rb           |    2 +-
+ .../framework/login_scanner/wordpress_multicall.rb |    4 -
+ .../framework/login_scanner/wordpress_rpc.rb       |    4 -
+ lib/metasploit/framework/version.rb                |    2 +-
+ lib/msf/base/config.rb                             |   10 +-
+ lib/msf/base/sessions/meterpreter.rb               |   49 +-
+ lib/msf/base/sessions/unix_escaping.rb             |    2 +-
+ lib/msf/base/sessions/windows_escaping.rb          |    9 +
+ lib/msf/core/auxiliary/cnpilot.rb                  |    2 +-
+ lib/msf/core/auxiliary/rservices.rb                |    5 +-
+ lib/msf/core/data_store.rb                         |    2 +-
+ lib/msf/core/exploit/capture.rb                    |    1 -
+ lib/msf/core/exploit/exe.rb                        |    2 +-
+ lib/msf/core/exploit/php_exe.rb                    |    2 +-
+ .../remote/http/atlassian/product_fingerprint.rb   |  172 ++
+ lib/msf/core/exploit/remote/http/beyondtrust.rb    |   24 +-
+ .../remote/http/beyondtrust/remote_support.rb      |  699 +++++++
+ .../core/exploit/remote/http/nagios_xi/login.rb    |    4 +-
+ lib/msf/core/exploit/remote/http/pihole.rb         |    2 +-
+ .../core/exploit/remote/http/wordpress/helpers.rb  |    2 +-
+ lib/msf/core/exploit/remote/ipv6.rb                |   16 -
+ lib/msf/core/exploit/remote/kerberos/client.rb     |    2 +-
+ .../remote/kerberos/service_authenticator/base.rb  |  288 ++-
+ .../kerberos/service_authenticator/options.rb      |    2 +-
+ lib/msf/core/exploit/remote/snmp_client.rb         |   67 +-
+ .../core/exploit/remote/tincd_exploit_client.rb    |    2 +-
+ lib/msf/core/feature_manager.rb                    |    2 +-
+ lib/msf/core/module/alert.rb                       |    2 +-
+ lib/msf/core/module/type.rb                        |    4 +-
+ lib/msf/core/packet_fu_compat.rb                   |   25 +
+ lib/msf/core/payload/adapter/fetch.rb              |   22 +-
+ lib/msf/core/payload/adapter/fetch/https.rb        |   13 +
+ .../core/payload/adapter/fetch/linux_options.rb    |    5 +-
+ lib/msf/core/payload/adapter/fetch/pipe.rb         |   13 +-
+ lib/msf/core/payload/adapter/fetch/server/https.rb |   26 +-
+ lib/msf/core/payload/java.rb                       |    2 +-
+ lib/msf/core/payload/stager.rb                     |    2 +-
+ lib/msf/core/post/file.rb                          |  209 +-
+ lib/msf/core/post/vcenter/database.rb              |    2 +-
+ lib/msf/core/post/vcenter/vcenter.rb               |    2 +-
+ lib/msf/core/rpc/json/dispatcher.rb                |    2 +-
+ lib/msf/core/rpc/json/request.rb                   |    3 +-
+ lib/msf/core/rpc/v10/service.rb                    |   34 +-
+ lib/msf/ui/console/command_dispatcher/core.rb      |   18 +-
+ lib/msf/ui/console/command_dispatcher/creds.rb     |    2 +-
+ lib/msf/ui/console/driver.rb                       |    6 +-
+ lib/msf_autoload.rb                                |    6 +-
+ lib/rex/parser/ini.rb                              |   15 +-
+ lib/rex/post/meterpreter/extensions/kiwi/kiwi.rb   |    2 +-
+ lib/rex/proto/amqp/version_0_9_1/client.rb         |    2 +-
+ lib/rex/proto/dns/static_hostnames.rb              |   19 +-
+ lib/rex/proto/dns/upstream_rule.rb                 |   12 +-
+ lib/rex/proto/http/client_request.rb               |    2 +-
+ lib/rex/proto/http/packet.rb                       |   36 +-
+ lib/rex/proto/http/server.rb                       |   33 +-
+ lib/rex/proto/kerberos/crypto.rb                   |    2 +-
+ lib/rex/proto/kerberos/gss_token_parser.rb         |   67 +
+ .../proto/kerberos/kerberos_logger_subscriber.rb   |  262 +--
+ .../kerberos/kerberos_readable_text_presenter.rb   |   46 +-
+ lib/rex/proto/kerberos/kerberos_subscriber.rb      |   21 +
+ .../proto/kerberos/kerberos_trace_serializer.rb    |  180 ++
+ .../service_authentication_trace_presenter.rb      |  436 ++++
+ lib/rex/proto/nuuo/response.rb                     |    2 +
+ lib/rex/proto/steam/message.rb                     |    3 +-
+ lib/rex/ui/text/output/file.rb                     |    1 +
+ lib/snmp/manager.rb                                |  145 +-
+ lib/snmp/mib.rb                                    |   83 +-
+ lib/snmp/usm.rb                                    |  579 ++++++
+ metasploit-framework.gemspec                       |    6 +-
+ .../http/atlassian_data_center_cve_2026_21589.rb   |  903 +++++++++
+ modules/auxiliary/admin/http/nacos_auth_bypass.rb  |  236 +++
+ modules/auxiliary/admin/ldap/kerberloss.rb         |  342 ++++
+ .../networking/cisco_snmp_callhome_cli_exec.rb     |  725 +++++++
+ .../gather/docmost_fileread_cve_2025_57231.rb      |   99 +
+ modules/auxiliary/gather/kerberoast.rb             |   12 +-
+ modules/auxiliary/gather/suite_crm_export_sqli.rb  |    8 +-
+ .../gather/wp_welcart_fileread_cve_2022_4140.rb    |  103 +
+ .../auxiliary/gather/zimbra_ews_mailbox_access.rb  |  774 ++++++++
+ .../http/apache_mod_http2_cve_2026_119618.rb       |  122 ++
+ .../scanner/http/joomla_bruteforce_login.rb        |    2 +-
+ modules/auxiliary/scanner/http/jupyter_login.rb    |    8 +-
+ .../auxiliary/scanner/http/litellm_proxy_sqli.rb   |   15 +-
+ .../scanner/http/plex_media_server_file_read.rb    |  163 ++
+ .../scanner/http/vllm_anthropic_info_leak.rb       |  189 ++
+ .../scanner/http/zenload_balancer_traversal.rb     |    2 +-
+ modules/auxiliary/scanner/rservices/rsh_login.rb   |    2 +-
+ .../scanner/sap/sap_router_portscanner.rb          |    2 +-
+ .../auxiliary/spoof/ipv6/ipv6_ra_dns_takeover.rb   |   52 +-
+ modules/auxiliary/vsploit/pii/web_pii.rb           |    2 +-
+ .../linux/http/beyondtrust_rs_mrs_file_upload.rb   |  182 ++
+ .../linux/http/centreon_auth_rce_cve_2025_5946.rb  |    2 +-
+ .../http/changedetection_rce_cve_2024_32651.rb     |  110 ++
+ .../http/cisco_sdwan_manager_auth_bypass_rce.rb    |  580 ++++++
+ .../http/craftcms_preauth_rce_cve_2025_32432.rb    |    9 +-
+ .../linux/http/lexmark_faxtrace_settings.rb        |    2 +-
+ .../http/microfocus_secure_messaging_gateway.rb    |    2 +-
+ .../http/motioneye_auth_rce_cve_2025_60787.rb      |    5 +-
+ .../http/olivetin_action_command_injection.rb      |  191 ++
+ .../http/pandora_fms_auth_rce_cve_2024_11320.rb    |    2 +-
+ .../http/pandora_fms_auth_rce_cve_2024_12971.rb    |    2 +-
+ modules/exploits/linux/http/vestacp_exec.rb        |    2 +-
+ .../linux/http/zimbra_admin_deployzimlet_rce.rb    |  533 +++++
+ .../linux/local/cve_2021_4034_pwnkit_lpe_pkexec.rb |    2 +-
+ .../linux/snmp/cisco_ios_xe_snmp_guestshell.rb     | 1462 ++++++++++++++
+ .../linux/ssh/openssh_musl_crypt_bypass.rb         |  230 +++
+ .../multi/http/adobe_aem_forms_debug_ognl_rce.rb   |  132 ++
+ ..._struts2_fileupload_traversal_cve_2024_53677.rb |  159 ++
+ .../atlassian_confluence_rce_cve_2026_90436.rb     |  352 ++++
+ .../multi/http/geoserver_wfs_hsqldb_unauth_rce.rb  |  963 +++++++++
+ .../exploits/multi/http/gogs_git_symlink_rce.rb    |  426 ++++
+ .../http/langflow_unauth_rce_cve_2026_9198.rb      |    6 +-
+ modules/exploits/multi/misc/java_jdwp_debugger.rb  |    4 +-
+ .../commvault_rce_cve_2025_57790_cve_2025_57791.rb |   19 +-
+ modules/exploits/windows/http/hp_nnm_ovas.rb       |    2 +-
+ .../windows/license/calicserv_getconfig.rb         |    2 +-
+ modules/payloads/adapters/cmd/windows/https/x64.rb |    3 +-
+ modules/payloads/adapters/cmd/windows/https/x86.rb |    3 +-
+ .../linux/aarch64/meterpreter_reverse_http.rb      |    2 +-
+ .../linux/aarch64/meterpreter_reverse_https.rb     |    2 +-
+ .../linux/aarch64/meterpreter_reverse_tcp.rb       |    2 +-
+ .../linux/armbe/meterpreter_reverse_http.rb        |    2 +-
+ .../linux/armbe/meterpreter_reverse_https.rb       |    2 +-
+ .../singles/linux/armbe/meterpreter_reverse_tcp.rb |    2 +-
+ .../linux/armle/meterpreter_reverse_http.rb        |    2 +-
+ .../linux/armle/meterpreter_reverse_https.rb       |    2 +-
+ .../singles/linux/armle/meterpreter_reverse_tcp.rb |    2 +-
+ .../linux/mips64/meterpreter_reverse_http.rb       |    2 +-
+ .../linux/mips64/meterpreter_reverse_https.rb      |    2 +-
+ .../linux/mips64/meterpreter_reverse_tcp.rb        |    2 +-
+ .../linux/mipsbe/meterpreter_reverse_http.rb       |    2 +-
+ .../linux/mipsbe/meterpreter_reverse_https.rb      |    2 +-
+ .../linux/mipsbe/meterpreter_reverse_tcp.rb        |    2 +-
+ .../linux/mipsle/meterpreter_reverse_http.rb       |    2 +-
+ .../linux/mipsle/meterpreter_reverse_https.rb      |    2 +-
+ .../linux/mipsle/meterpreter_reverse_tcp.rb        |    2 +-
+ .../singles/php/meterpreter_reverse_tcp.rb         |    2 +-
+ modules/post/multi/gather/dns_srv_lookup.rb        |   12 +-
+ modules/post/osx/gather/terminal_save_state.rb     |  563 ++++++
+ modules/post/windows/escalate/golden_ticket.rb     |    2 +-
+ modules/post/windows/gather/enum_applications.rb   |    5 +-
+ modules/post/windows/manage/dell_memory_protect.rb |    2 +-
+ modules/post/windows/manage/rpcapd_start.rb        |   16 +-
+ msfrpcd                                            |    8 +
+ plugins/msgrpc.rb                                  |    6 +-
+ plugins/session_notifier.rb                        |   19 +-
+ scripts/meterpreter/multicommand.rb                |    2 +-
+ scripts/meterpreter/packetrecorder.rb              |    2 +-
+ scripts/meterpreter/remotewinenum.rb               |    2 +-
+ scripts/resource/meterpreter_compatibility.rc      |    8 +-
+ spec/README.md                                     |   20 +-
+ spec/acceptance/README.md                          |    5 +
+ .../framework/login_scanner/mybook_live_spec.rb    |    6 +
+ .../metasploit/framework/login_scanner/smh_spec.rb |    6 +
+ spec/lib/msf/base/config_spec.rb                   |   64 +
+ spec/lib/msf/base/serializer/readable_text_spec.rb |    4 +-
+ .../msf/base/sessions/command_shell_unix_spec.rb   |    8 +
+ .../base/sessions/command_shell_windows_spec.rb    |    7 +
+ spec/lib/msf/base/sessions/meterpreter_spec.rb     |   58 +
+ spec/lib/msf/core/data_store_spec.rb               |   18 +
+ spec/lib/msf/core/exploit/capture_spec.rb          |   28 +
+ spec/lib/msf/core/exploit/http/pihole_spec.rb      |   17 +
+ .../http/atlassian/product_fingerprint_spec.rb     |  212 ++
+ .../remote/http/beyondtrust/remote_support_spec.rb |  346 ++++
+ .../remote/http/beyondtrust/transport_spec.rb      |   86 +
+ spec/lib/msf/core/exploit/remote/ipv6_spec.rb      |   18 +
+ .../kerberos/service_authenticator/base_spec.rb    |  242 +++
+ spec/lib/msf/core/exploit/remote/ms_icpr_spec.rb   |    4 +
+ .../msf/core/exploit/remote/snmp_client_spec.rb    |  118 ++
+ spec/lib/msf/core/feature_manager_spec.rb          |   82 +-
+ spec/lib/msf/core/packet_fu_compat_spec.rb         |  144 ++
+ spec/lib/msf/core/payload/adapter/fetch_spec.rb    |  237 +++
+ spec/lib/msf/core/payload/stager_spec.rb           |   40 +
+ spec/lib/msf/core/post/file_spec.rb                |  421 +++-
+ spec/lib/msf/core/rpc/json/request_spec.rb         |   39 +
+ spec/lib/msf/core/rpc/v10/rpc_auth_spec.rb         |   84 +
+ spec/lib/msf/core/rpc/v10/rpc_health_spec.rb       |   60 +
+ spec/lib/msf/core/rpc/v10/rpc_plugin_spec.rb       |   77 +
+ spec/lib/msf/core/rpc/v10/service_spec.rb          |   51 +
+ .../console/command_dispatcher/save_config_spec.rb |   28 +
+ spec/lib/rex/parser/ini_spec.rb                    |   66 +
+ .../rex/proto/amqp/version_0_9_1/client_spec.rb    |   34 +
+ spec/lib/rex/proto/dns/static_hostnames_spec.rb    |   22 +
+ spec/lib/rex/proto/dns/upstream_rule_spec.rb       |   42 +
+ spec/lib/rex/proto/http/client_request_spec.rb     |   59 +-
+ spec/lib/rex/proto/http/packet_spec.rb             |  176 ++
+ .../rex/proto/kerberos/gss_token_parser_spec.rb    |  132 ++
+ .../kerberos/kerberos_logger_subscriber_spec.rb    |  321 +++
+ .../kerberos/kerberos_trace_serializer_spec.rb     |   42 +
+ .../service_authentication_trace_presenter_spec.rb |  121 ++
+ spec/lib/rex/proto/nuuo/client_spec.rb             |   18 +
+ spec/lib/rex/proto/steam/message_spec.rb           |   13 +
+ spec/lib/rex/proto/tftp/server_spec.rb             |   20 +
+ spec/lib/rex/ui/text/output/file_spec.rb           |   23 +
+ spec/lib/snmp/discovery_timeout_spec.rb            |  143 ++
+ spec/lib/snmp/manager_spec.rb                      |  138 ++
+ spec/lib/snmp/mib_spec.rb                          |   23 +
+ spec/lib/snmp/review_regressions_spec.rb           |  197 ++
+ spec/lib/snmp/usm_discovery_spec.rb                |  108 +
+ spec/lib/snmp/usm_packet_spec.rb                   |  171 ++
+ spec/lib/snmp/usm_response_correlation_spec.rb     |  102 +
+ spec/lib/snmp/usm_spec.rb                          |   95 +
+ spec/lib/snmp/usm_timeliness_spec.rb               |  113 ++
+ .../auxiliary/admin/ldap/kerberloss_spec.rb        |  296 +++
+ spec/modules/auxiliary/gather/kerberoast_spec.rb   |   79 +
+ .../auxiliary/scanner/mysql/mysql_login_spec.rb    |    2 +
+ .../spoof/ipv6/ipv6_ra_dns_takeover_spec.rb        |   49 +
+ .../craftcms_preauth_rce_cve_2025_32432_spec.rb    |   71 +
+ .../http/motioneye_auth_rce_cve_2025_60787_spec.rb |   54 +
+ ...vault_rce_cve_2025_57790_cve_2025_57791_spec.rb |   65 +
+ .../payloads/adapters/cmd/linux/ftp/x64_spec.rb    |   17 +-
+ .../payloads/adapters/cmd/linux/https/x64_spec.rb  |    5 +
+ .../adapters/cmd/windows/https/x64_spec.rb         |    5 +-
+ .../adapters/cmd/windows/https/x86_spec.rb         |    5 +-
+ .../post/windows/escalate/golden_ticket_spec.rb    |   43 +
+ .../post/windows/gather/enum_applications_spec.rb  |   60 +
+ .../windows/manage/dell_memory_protect_spec.rb     |   36 +
+ spec/plugins/session_notifier_spec.rb              |   68 +
+ .../db_manager/import/metasploit_framework/zip.rb  |   66 +-
+ spec/tools/dev/detect_dead_reference_links_spec.rb |  291 +++
+ tools/dev/check_external_scripts.rb                |    2 +-
+ tools/dev/detect_dead_reference_links.rb           |  116 +-
+ tools/dev/update_joomla_components.rb              |    4 +-
+ tools/dev/update_user_agent_strings.rb             |    2 +-
+ 298 files changed, 26099 insertions(+), 1247 deletions(-)
+
+commit 4be14f4e0b189419fe8bebfc6f7ec1ecc1d46d07
+Author: Jack Heysel <jack_heysel@rapid7.com>
+Date:   Thu Dec 10 10:54:14 2026 -0700
+
+    Metasploit Payloads Bump
+
+ Gemfile.lock                 | 9 +++++++++
+ metasploit-framework.gemspec | 4 ++++
+ 2 files changed, 13 insertions(+)
+
+commit c3039aa3d1b24074bec9cbb6691cb85f767fe4bc
+Merge: 2130f36b05 6881288899
+Author: Christophe De La Fuente <56716719+cdelafuente-r7@users.noreply.github.com>
+Date:   Thu Dec 10 16:11:32 2026 +0100
+
+    Merge pull request #22000 from mjatin2007/jatin/rpc-auth-spec
+    
+    Add specs for RPC authentication endpoints
+
+ spec/lib/msf/core/rpc/v10/rpc_auth_spec.rb | 84 ++++++++++++++++++++++++++++++
+ 1 file changed, 84 insertions(+)
+
+commit 2130f36b0593ca5ce189a14ef89951b48e7e3e0e
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Thu Dec 10 01:25:41 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit e5c3630a570522f1c89ff14d9b875f7e471e2617
+Merge: 3d7ede1632 c0851c5832
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Wed Dec 9 18:16:33 2026 -0700
+
+    Merge pull request #22264 from bwatters-r7/fix/msf-post-file-shellwords
+    
+    Prevent shell injections in the post file library
+
+ lib/msf/core/post/file.rb                      | 209 ++++++++----
+ modules/post/osx/gather/terminal_save_state.rb |   4 +-
+ spec/lib/msf/core/post/file_spec.rb            | 421 +++++++++++++++++++++++--
+ 3 files changed, 545 insertions(+), 89 deletions(-)
