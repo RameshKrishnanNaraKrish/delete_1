@@ -1,0 +1,75 @@
+commit 4e35472de7f58421a5a71043c625198cd67ce797
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Fri Dec 11 23:48:58 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 69 +++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 69 insertions(+)
+
+commit fe7fc9acd6779a94c7b18684fa4dbec6a37c460e
+Merge: 15452cf7ab 21c77853a2
+Author: bwatters-r7 <bwatters-r7@github>
+Date:   Fri Dec 11 17:39:57 2026 -0600
+
+    Merge pull request #22173 from jheysel-r7/feat/mod/vmware_srp_auth_bypass
+    
+    VMWare vCenter SRP Auth Bypass to Root (CVE-2026-123890)
+
+ .../admin/vmware/vcenter_srp_auth_bypass.md        | 269 ++++++++++++
+ lib/msf/base/sessions/vmdir.rb                     | 186 +++++++++
+ lib/msf/core/exploit/remote/http/vmware_vcenter.rb | 328 +++++++++++++++
+ lib/msf/core/exploit/remote/vmdir.rb               | 435 ++++++++++++++++++++
+ .../admin/vmware/vcenter_srp_auth_bypass.rb        | 451 +++++++++++++++++++++
+ spec/file_fixtures/vmdir/database.json             |  23 ++
+ spec/file_fixtures/vmdir/srp.json                  |  13 +
+ spec/lib/msf/base/sessions/vmdir_spec.rb           |  99 +++++
+ .../exploit/remote/http/vmware_vcenter_spec.rb     | 315 ++++++++++++++
+ spec/lib/msf/core/exploit/remote/vmdir_spec.rb     | 258 ++++++++++++
+ .../admin/vmware/vcenter_srp_auth_bypass_spec.rb   | 347 ++++++++++++++++
+ 11 files changed, 2724 insertions(+)
+
+commit 15452cf7ab27b76658482dcb29ebb5c3456242d5
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Fri Dec 11 21:47:15 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 28 ++++++++++++++--------------
+ 1 file changed, 14 insertions(+), 14 deletions(-)
+
+commit a7e75bc16d511a48b0be69664e23b982d9d67d13
+Merge: 4e75cbd1e0 8587993559
+Author: bwatters-r7 <bwatters-r7@github>
+Date:   Fri Dec 11 15:38:41 2026 -0600
+
+    Merge pull request #22134 from Ghxstsec/modernize/jboss-httpfingerprint-check
+    
+    Add check method and AutoCheck to JBoss deployer modules
+
+ modules/exploits/multi/http/jboss_bshdeployer.rb   | 43 +++++++++++++++++++++-
+ .../multi/http/jboss_deploymentfilerepository.rb   | 43 +++++++++++++++++++++-
+ modules/exploits/multi/http/jboss_maindeployer.rb  | 43 +++++++++++++++++++++-
+ 3 files changed, 123 insertions(+), 6 deletions(-)
+
+commit 21c77853a2eaac449e273e7ee08c289603bee6f0
+Author: Jack Heysel <jack_heysel@rapid7.com>
+Date:   Fri Dec 11 13:23:49 2026 -0700
+
+    Generated session arch fix
+
+ lib/msf/core/exploit/remote/http/vmware_vcenter.rb |  8 +++++
+ spec/lib/msf/base/sessions/vmdir_spec.rb           |  4 +++
+ .../exploit/remote/http/vmware_vcenter_spec.rb     | 38 ++++++++++++++++++++++
+ 3 files changed, 50 insertions(+)
+
+commit 1a15807b1468564e1f618a42908a10f332348567
+Author: Jack Heysel <jack_heysel@rapid7.com>
+Date:   Fri Dec 11 13:13:17 2026 -0700
+
+    Added DELETE_CREDS option
+
+ .../admin/vmware/vcenter_srp_auth_bypass.md        |  72 +++++++++----
+ .../admin/vmware/vcenter_srp_auth_bypass.rb        |  76 +++++++------
+ .../admin/vmware/vcenter_srp_auth_bypass_spec.rb   | 118 ++++++++++++++++-----
+ 3 files changed, 186 insertions(+), 80 deletions(-)
