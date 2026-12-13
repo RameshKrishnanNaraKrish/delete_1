@@ -1,0 +1,25 @@
+commit 0cb61395ce76dbc5e286b20308cb152b308c4571
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Sat Dec 12 03:24:22 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 59 +++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 59 insertions(+)
+
+commit bda732129a9798e429edf0e74868ebf2b4b0ce10
+Merge: 4e35472de7 bfdf8bc3c4
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Fri Dec 11 20:15:22 2026 -0700
+
+    Merge pull request #22139 from bwatters-r7/exploit/php2shell
+    
+    Add PHP Apache mod_php Session UAF exploit
+
+ .../modules/exploit/linux/http/cve_2026_109618.md  |  439 +++++++
+ .../core/exploit/remote/php_session_uaf/engine.rb  |  145 +++
+ .../core/exploit/remote/php_session_uaf/php_8_2.rb | 1367 ++++++++++++++++++++
+ .../core/exploit/remote/php_session_uaf/php_8_4.rb |  437 +++++++
+ modules/exploits/linux/http/cve_2026_109618.rb     |  546 ++++++++
+ .../exploit/remote/php_session_uaf/engine_spec.rb  |  202 +++
+ 6 files changed, 3136 insertions(+)
