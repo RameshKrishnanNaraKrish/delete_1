@@ -1,0 +1,372 @@
+commit 28f86946d0f7c426c2388eabc6a9395c5cc947ad
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Tue Dec 15 21:35:09 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 59 +++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 59 insertions(+)
+
+commit 8cb09940f62d380c53660707c58de006c95e3882
+Merge: 07430beabb 9a65c27a25
+Author: bwatters-r7 <bwatters-r7@github>
+Date:   Tue Dec 15 15:26:22 2026 -0600
+
+    Merge pull request #22086 from mjatin2007/feature/cwp-cve-2025-48703
+    
+    Add Control Web Panel CVE-2025-48703 exploit module
+
+ .../control_web_panel_filemanager2_cmd_exec.md     | 153 +++++++++++
+ .../control_web_panel_filemanager2_cmd_exec.rb     | 171 ++++++++++++
+ ...control_web_panel_filemanager2_cmd_exec_spec.rb | 290 +++++++++++++++++++++
+ 3 files changed, 614 insertions(+)
+
+commit 07430beabb5069fa3366eb9ba537ec25ef16e31d
+Merge: 5e7cac40b6 9de9a3b48a
+Author: bwatters-r7 <bwatters-r7@github>
+Date:   Tue Dec 15 15:13:05 2026 -0600
+
+    Merge pull request #22301 from kx7m2qd/spec/cert-provider
+    
+    Add specs for Msf::Ssl::CertProvider
+
+ spec/lib/msf/core/cert_provider_spec.rb | 158 ++++++++++++++++++++++++++++++++
+ 1 file changed, 158 insertions(+)
+
+commit 5e7cac40b6cde7eab724cac642fd1a3788367ce0
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Tue Dec 15 21:08:30 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 084b06d4bf05975f373a81f20d4018db781966bb
+Merge: 7a9e35a766 ec5fa474ad
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Tue Dec 15 13:59:26 2026 -0700
+
+    Merge pull request #22305 from bwatters-r7/fix/garak-opts
+    
+    Clarify and align garak docs for API_KEY use
+
+ .../How-To-Use-Plugins.md                          | 13 +++++++
+ .../auxiliary/scanner/garak/garak_langflow.md      | 42 +++++++++++++---------
+ .../modules/auxiliary/scanner/garak/garak_llama.md | 31 +++++++++-------
+ .../auxiliary/scanner/garak/garak_ollama.md        | 20 ++++++-----
+ modules/auxiliary/scanner/garak/garak_langflow.rb  |  4 +--
+ modules/auxiliary/scanner/garak/garak_llama.rb     |  6 ++--
+ modules/auxiliary/scanner/garak/garak_ollama.rb    |  6 +++-
+ plugins/garak.rb                                   |  7 ++--
+ plugins/garak/README.md                            | 41 ++++++++++++++++-----
+ plugins/garak/garak_integration.rb                 |  4 +--
+ spec/plugins/garak/plugin_spec.rb                  | 17 ++++++++-
+ 11 files changed, 133 insertions(+), 58 deletions(-)
+
+commit ec5fa474ad5cc2cbf647a1e55272defb1b886674
+Author: bwatters-r7 <bwatters-r7@github>
+Date:   Tue Dec 15 14:40:18 2026 -0600
+
+    Clarify Garak multi-host credential behavior
+    
+    Document per-host credential scope, full generator-name requirements, and
+    attribution options for configured scans.
+
+ docs/metasploit-framework.wiki/How-To-Use-Plugins.md        |  7 ++++++-
+ .../modules/auxiliary/scanner/garak/garak_langflow.md       |  4 +++-
+ .../modules/auxiliary/scanner/garak/garak_llama.md          |  2 ++
+ .../modules/auxiliary/scanner/garak/garak_ollama.md         |  4 +++-
+ plugins/garak/README.md                                     | 13 +++++++++++--
+ 5 files changed, 25 insertions(+), 5 deletions(-)
+
+commit fc7bc853a0969b0a6ee27051be76b5b7d5fb667d
+Author: bwatters-r7 <bwatters-r7@github>
+Date:   Tue Dec 15 13:19:55 2026 -0600
+
+    Distinguish module API_KEY from garak_scan API_KEY and API_KEY_ENV, reject raw
+    credentials outside scans, and synchronize scanner guidance and console output.
+
+ .../How-To-Use-Plugins.md                          |  8 +++++
+ .../auxiliary/scanner/garak/garak_langflow.md      | 38 +++++++++++++---------
+ .../modules/auxiliary/scanner/garak/garak_llama.md | 29 +++++++++--------
+ .../auxiliary/scanner/garak/garak_ollama.md        | 18 +++++-----
+ modules/auxiliary/scanner/garak/garak_langflow.rb  |  4 +--
+ modules/auxiliary/scanner/garak/garak_llama.rb     |  6 ++--
+ modules/auxiliary/scanner/garak/garak_ollama.rb    |  6 +++-
+ plugins/garak.rb                                   |  7 ++--
+ plugins/garak/README.md                            | 30 +++++++++++++----
+ plugins/garak/garak_integration.rb                 |  4 +--
+ spec/plugins/garak/plugin_spec.rb                  | 17 +++++++++-
+ 11 files changed, 111 insertions(+), 56 deletions(-)
+
+commit 7a9e35a7668b80cff035d20e92d82f3b911cc208
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Tue Dec 15 17:42:08 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 163 ++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 163 insertions(+)
+
+commit 74bae70c1f1bccf2060a3703aa9bfac166ab9cb4
+Merge: b668f17539 4c6acfe7f9
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Tue Dec 15 10:33:04 2026 -0700
+
+    Merge pull request #21998 from bwatters-r7/feature/garak-plugin
+    
+    Add garak integration as plugin
+
+ .../How-To-Use-Plugins.md                          |  27 ++
+ .../auxiliary/scanner/garak/garak_langflow.md      | 192 ++++++++++
+ .../modules/auxiliary/scanner/garak/garak_llama.md | 161 ++++++++
+ .../auxiliary/scanner/garak/garak_ollama.md        | 183 +++++++++
+ lib/msf/core/auxiliary/garak.rb                    | 334 +++++++++++++++++
+ modules/auxiliary/scanner/garak/garak_langflow.rb  | 211 +++++++++++
+ modules/auxiliary/scanner/garak/garak_llama.rb     | 179 +++++++++
+ modules/auxiliary/scanner/garak/garak_ollama.rb    | 156 ++++++++
+ plugins/garak.rb                                   | 185 ++++++++++
+ plugins/garak/README.md                            | 158 ++++++++
+ plugins/garak/garak_integration.rb                 | 411 +++++++++++++++++++++
+ spec/lib/msf/core/auxiliary/garak_spec.rb          | 261 +++++++++++++
+ .../auxiliary/scanner/garak/garak_langflow_spec.rb | 259 +++++++++++++
+ .../auxiliary/scanner/garak/garak_llama_spec.rb    | 140 +++++++
+ .../auxiliary/scanner/garak/garak_ollama_spec.rb   | 172 +++++++++
+ .../garak/garak_integration_artifacts_spec.rb      |  34 ++
+ .../garak/garak_integration_discovery_spec.rb      |  73 ++++
+ .../garak/garak_integration_listing_spec.rb        |  81 ++++
+ spec/plugins/garak/garak_integration_spec.rb       | 341 +++++++++++++++++
+ spec/plugins/garak/garak_spec_helper.rb            |  10 +
+ spec/plugins/garak/plugin_spec.rb                  | 121 ++++++
+ 21 files changed, 3689 insertions(+)
+
+commit 9de9a3b48a27cdebd55ed7d5cefc50d941713823
+Author: kx7m2qd <240281788+kx7m2qd@users.noreply.github.com>
+Date:   Tue Dec 15 20:56:52 2026 +0530
+
+    Add specs for Msf::Ssl::CertProvider
+    
+    CertProvider had no specs. These cover what it does today, so the fixes
+    planned in #22011 are easier to review. Three known bugs are marked
+    pending.
+
+ spec/lib/msf/core/cert_provider_spec.rb | 158 ++++++++++++++++++++++++++++++++
+ 1 file changed, 158 insertions(+)
+
+commit b668f17539ba049671c2dba17141f26fa47338b0
+Merge: aaa45fce1b 0a651363b4
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Tue Dec 15 13:58:30 2026 +0000
+
+    Merge pull request #22221 from Aaditya1273/fix/git-lfs-empty-valid-objects
+    
+    Reject Git-LFS request when no object matches
+
+ lib/msf/core/exploit/git/lfs/response.rb           |  6 +++-
+ spec/lib/msf/core/exploit/git/lfs/response_spec.rb | 32 ++++++++++++++++++++++
+ 2 files changed, 37 insertions(+), 1 deletion(-)
+
+commit aaa45fce1b4efe30d19c6c18a6edd9307578e0b8
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Tue Dec 15 13:51:05 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 1ba200db971e9d9ba4b591692323aecf5efcd225
+Merge: 7cf226fc73 28cb84aaf0
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Tue Dec 15 13:42:33 2026 +0000
+
+    Merge pull request #22235 from Yeagerist0/fix/eyesofnetwork-check-code
+    
+    Fix NoMethodError in eyesofnetwork_autodiscovery_rce check for unaffected versions
+
+ modules/exploits/linux/http/eyesofnetwork_autodiscovery_rce.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 7cf226fc73662fc6423e1c33c8d476c77802683e
+Merge: ef56df89fd 699044c7ce
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Tue Dec 15 13:40:53 2026 +0000
+
+    Merge pull request #22242 from Yeagerist0/fix/ibm-sametime-unsuccessful-print
+    
+    Fix NoMethodError in ibm_sametime_webplayer_dos when the DoS is unsuccessful
+
+ modules/auxiliary/dos/misc/ibm_sametime_webplayer_dos.rb | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit ef56df89fd1e07f1631665c2c592635d52e6e4ff
+Merge: 6817b58e66 1b4da49bd5
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Tue Dec 15 13:38:27 2026 +0000
+
+    Merge pull request #22254 from Aaditya1273/fix/dns-cache-stop-flush
+    
+    Fix DNS cache flush deleting nothing on stop
+
+ lib/rex/proto/dns/cache.rb           |  2 +-
+ spec/lib/rex/proto/dns/cache_spec.rb | 36 ++++++++++++++++++++++++++++++++++++
+ 2 files changed, 37 insertions(+), 1 deletion(-)
+
+commit 6817b58e66b30f99bc1245bf6f073fc851564124
+Merge: 5bb748d01b 844cd48c79
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Tue Dec 15 13:33:25 2026 +0000
+
+    Merge pull request #22286 from aryamirani/fix-rmi-extract-string-length
+    
+    Fix java_rmi_registry crash on RMI strings with length >= 0x8000
+
+ lib/msf/core/exploit/remote/java/rmi/util.rb           |  3 ++-
+ spec/lib/msf/core/exploit/remote/java/rmi/util_spec.rb | 10 ++++++++++
+ 2 files changed, 12 insertions(+), 1 deletion(-)
+
+commit 5bb748d01b1a649ad1e945788246029d675452f4
+Merge: 6897b42d88 d30993217c
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Tue Dec 15 12:42:09 2026 +0000
+
+    Merge pull request #22294 from aryamirani/fix-sip-header-without-headers
+    
+    Don't hang on SIP responses without headers
+
+ lib/rex/proto/sip/response.rb           | 3 +++
+ spec/lib/rex/proto/sip/response_spec.rb | 1 +
+ 2 files changed, 4 insertions(+)
+
+commit 6897b42d883e0a4f0bdc69b1de23802755f2f174
+Merge: a68d06877f 40c34a12dc
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Tue Dec 15 12:39:48 2026 +0000
+
+    Merge pull request #22297 from VyankateshRohokale/docs/hashdump-overview
+    
+    docs: fix and extend hashdump module docs
+
+ .../modules/post/windows/gather/hashdump.md        | 38 +++++++++++++++-------
+ 1 file changed, 27 insertions(+), 11 deletions(-)
+
+commit a68d06877fccf7768d6cb97c9df8d690177242df
+Merge: 6471efbaca 0de8b15f06
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Tue Dec 15 12:15:29 2026 +0000
+
+    Merge pull request #22296 from adfoster-r7/update-websocket-dependencies
+    
+    Update websocket dependencies
+
+ Gemfile.lock | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 6471efbacad60e18f3bca5d2dc856b657d90a1d8
+Merge: 39bd0f7e11 268c690183
+Author: cgranleese-r7 <69522014+cgranleese-r7@users.noreply.github.com>
+Date:   Tue Dec 15 11:53:25 2026 +0000
+
+    Merge pull request #22292 from aryamirani/fix-kademlia-pong-invalid-data
+    
+    Don't crash Kademlia Pong.from_data on invalid messages
+
+ lib/rex/proto/kademlia/pong.rb           | 1 +
+ spec/lib/rex/proto/kademlia/pong_spec.rb | 4 ++++
+ 2 files changed, 5 insertions(+)
+
+commit 40c34a12dc378564aea7118a3d0dedbc082b474a
+Author: Vyankatesh Rohokale <piyushrohokale2525@gmail.com>
+Date:   Tue Dec 15 17:21:18 2026 +0530
+
+    docs: fix and extend hashdump module docs
+
+ .../modules/post/windows/gather/hashdump.md        | 38 +++++++++++++++-------
+ 1 file changed, 27 insertions(+), 11 deletions(-)
+
+commit 0de8b15f065e0b2a78b6c1828002876d982e5d28
+Author: adfoster-r7 <adfoster-r7@github>
+Date:   Tue Dec 15 11:34:43 2026 +0000
+
+    Update websocket dependencies
+
+ Gemfile.lock | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 39bd0f7e1130b100cda477ad20e0aa7a24528ea5
+Merge: e559a14410 75d899ff29
+Author: cgranleese-r7 <69522014+cgranleese-r7@users.noreply.github.com>
+Date:   Tue Dec 15 11:04:12 2026 +0000
+
+    Merge pull request #22270 from VyankateshRohokale/docs/blank-passwords-option-name
+    
+    docs: use the real option name BLANK_PASSWORDS in login module docs
+
+ documentation/modules/auxiliary/scanner/amqp/amqp_login.md     | 2 +-
+ documentation/modules/auxiliary/scanner/http/appletv_login.md  | 2 +-
+ documentation/modules/auxiliary/scanner/http/axis_login.md     | 2 +-
+ documentation/modules/auxiliary/scanner/http/jenkins_login.md  | 2 +-
+ documentation/modules/auxiliary/scanner/http/opnsense_login.md | 2 +-
+ documentation/modules/auxiliary/scanner/http/pfsense_login.md  | 2 +-
+ documentation/modules/auxiliary/scanner/ssh/ssh_login.md       | 2 +-
+ documentation/modules/auxiliary/scanner/winrm/winrm_login.md   | 2 +-
+ 8 files changed, 8 insertions(+), 8 deletions(-)
+
+commit e559a14410db3c3febd0a0329b3df90ae148cb7b
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Tue Dec 15 10:44:48 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 07be1e91cefc9627be13b51e2421e25a63061765
+Merge: 62d314ade3 09bab3ac8e
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Tue Dec 15 10:35:23 2026 +0000
+
+    Merge pull request #22268 from jaijaiswal-ctrl/fix/nntp-login-redundant-prefix
+    
+    Remove duplicate target prefix in nntp_login
+
+ modules/auxiliary/scanner/nntp/nntp_login.rb | 18 +++++++++---------
+ 1 file changed, 9 insertions(+), 9 deletions(-)
+
+commit 62d314ade379930a03430daab732a4abdae15e36
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Tue Dec 15 09:27:31 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit b60f900989e8a68ba2cfbd90e4031b6d448eca5d
+Merge: 0cb61395ce 7ebd04da32
+Author: cgranleese-r7 <69522014+cgranleese-r7@users.noreply.github.com>
+Date:   Tue Dec 15 09:18:58 2026 +0000
+
+    Merge pull request #22277 from jaijaiswal-ctrl/fix/pop3-version-redundant-prefix
+    
+    Remove duplicate target prefix in pop3_version
+
+ modules/auxiliary/scanner/pop3/pop3_version.rb | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit d30993217c96b4a514cbefd41b6aef434d98d732
+Author: Arya Mirani <aryamirani06@gmail.com>
+Date:   Tue Dec 15 10:22:21 2026 +0530
+
+    Don't hang on SIP responses without headers
+    
+    extract_headers returns nil when there are no headers, and nil.select
+    calls the public Kernel#select from lib/rex.rb, which blocks forever.
+    Return nil from #header when there are no headers.
+    
+    Fixes #22289
+
+ lib/rex/proto/sip/response.rb           | 3 +++
+ spec/lib/rex/proto/sip/response_spec.rb | 1 +
+ 2 files changed, 4 insertions(+)
