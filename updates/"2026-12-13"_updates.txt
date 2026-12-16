@@ -80,6 +80,42 @@ Date:   Tue Dec 15 14:40:18 2026 -0600
  plugins/garak/README.md                                     | 13 +++++++++++--
  5 files changed, 25 insertions(+), 5 deletions(-)
 
+commit 361dc009620c1630716a8a91e3d8ceb4d4be9506
+Author: gargeya <293017851+gargeya-dev@users.noreply.github.com>
+Date:   Wed Dec 16 00:41:31 2026 +0530
+
+    Add DisclosureDate to auxiliary/dos modules
+    
+    Add the public disclosure date to the 12 modules under
+    modules/auxiliary/dos/ that cited a CVE but were missing one. Each date
+    comes from the earliest public disclosure recorded by the CVE record
+    (CVE.org datePublic) or the advisory cited by the module.
+    
+    Also correct the malformed 'Disclosure Date' key in rpcbomb.rb, give
+    Tautulli's RPORT registration a module-specific description so it
+    satisfies Lint/ModuleDuplicateOption, and remove the incorrect
+    CVE-2016-10542 reference from ws_dos.rb. That CVE covers an oversized
+    WebSocket payload, while the module exercises advisory 550, which has no
+    CVE and was disclosed on 2017-11-08.
+    
+    Refs #22298
+    
+    Signed-off-by: gargeya <293017851+gargeya-dev@users.noreply.github.com>
+
+ modules/auxiliary/dos/dhcp/isc_dhcpd_clientid.rb                | 1 +
+ modules/auxiliary/dos/freebsd/nfsd/nfsd_mount.rb                | 1 +
+ modules/auxiliary/dos/http/ms15_034_ulonglongadd.rb             | 1 +
+ modules/auxiliary/dos/http/tautulli_shutdown_exec.rb            | 3 ++-
+ modules/auxiliary/dos/http/ua_parser_js_redos.rb                | 1 +
+ modules/auxiliary/dos/http/wordpress_directory_traversal_dos.rb | 1 +
+ modules/auxiliary/dos/http/ws_dos.rb                            | 2 +-
+ modules/auxiliary/dos/misc/memcached.rb                         | 1 +
+ modules/auxiliary/dos/rpc/rpcbomb.rb                            | 2 +-
+ modules/auxiliary/dos/samba/lsa_addprivs_heap.rb                | 1 +
+ modules/auxiliary/dos/samba/lsa_transnames_heap.rb              | 1 +
+ modules/auxiliary/dos/samba/read_nttrans_ea_list.rb             | 1 +
+ 12 files changed, 13 insertions(+), 3 deletions(-)
+
 commit fc7bc853a0969b0a6ee27051be76b5b7d5fb667d
 Author: bwatters-r7 <bwatters-r7@github>
 Date:   Tue Dec 15 13:19:55 2026 -0600
@@ -141,6 +177,15 @@ Date:   Tue Dec 15 10:33:04 2026 -0700
  spec/plugins/garak/plugin_spec.rb                  | 121 ++++++
  21 files changed, 3689 insertions(+)
 
+commit e2568d0ac872264f62e7ef8eca8b2a5312f0ca1a
+Author: Christiaan <ai_bot@mac-1.home>
+Date:   Tue Dec 15 18:18:55 2026 +0100
+
+    Address adfoster-r7 review questions on iis_nemesiis
+
+ modules/exploits/windows/iis/iis_nemesiis.rb | 113 ++++++++++++++++++---------
+ 1 file changed, 78 insertions(+), 35 deletions(-)
+
 commit 9de9a3b48a27cdebd55ed7d5cefc50d941713823
 Author: kx7m2qd <240281788+kx7m2qd@users.noreply.github.com>
 Date:   Tue Dec 15 20:56:52 2026 +0530
@@ -153,6 +198,34 @@ Date:   Tue Dec 15 20:56:52 2026 +0530
 
  spec/lib/msf/core/cert_provider_spec.rb | 158 ++++++++++++++++++++++++++++++++
  1 file changed, 158 insertions(+)
+
+commit 9b1fd5695e3ab31f3bf2fa49e5b1ff88daa946a2
+Author: jaijaiswal <jaijaiswal112007@gmail.com>
+Date:   Tue Dec 15 18:43:12 2026 +0530
+
+    Add DisclosureDate to nginx_source_disclosure and auxiliary/admin/http CVE modules
+
+ modules/auxiliary/admin/http/cnpilot_r_cmd_exec.rb              | 1 +
+ modules/auxiliary/admin/http/cnpilot_r_fpt.rb                   | 1 +
+ modules/auxiliary/admin/http/contentkeeper_fileaccess.rb        | 1 +
+ modules/auxiliary/admin/http/iomega_storcenterpro_sessionid.rb  | 1 +
+ modules/auxiliary/admin/http/jboss_bshdeployer.rb               | 1 +
+ modules/auxiliary/admin/http/jboss_deploymentfilerepository.rb  | 1 +
+ modules/auxiliary/admin/http/nacos_auth_bypass.rb               | 5 ++++-
+ modules/auxiliary/admin/http/novell_file_reporter_filedelete.rb | 1 +
+ modules/auxiliary/admin/http/typo3_sa_2010_020.rb               | 1 +
+ modules/auxiliary/admin/http/ulterius_file_download.rb          | 1 +
+ modules/auxiliary/scanner/http/nginx_source_disclosure.rb       | 4 +++-
+ 11 files changed, 16 insertions(+), 2 deletions(-)
+
+commit 055fe8e369f9258666786021a8557342541b9fb5
+Author: Hitarth Jain <hitarth.24bcs10399@sst.scaler.com>
+Date:   Tue Dec 15 19:42:09 2026 +0530
+
+    Assert job RPC stop calls JobContainer#stop_job
+
+ spec/lib/msf/core/rpc/v10/rpc_job_spec.rb | 2 ++
+ 1 file changed, 2 insertions(+)
 
 commit b668f17539ba049671c2dba17141f26fa47338b0
 Merge: aaa45fce1b 0a651363b4
