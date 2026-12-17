@@ -1,0 +1,687 @@
+commit 8fa812cb29dba03a538abd9e0a17af7cbfdfd19c
+Author: jaijaiswal <jaijaiswal112007@gmail.com>
+Date:   Thu Dec 17 05:16:57 2026 +0530
+
+    Add DisclosureDate to remaining auxiliary and post CVE modules
+
+ modules/auxiliary/fileformat/badpdf.rb                          | 1 +
+ modules/auxiliary/server/relay/esc8_kerberos.rb                 | 1 +
+ modules/auxiliary/server/teamviewer_uri_smb_redirect.rb         | 1 +
+ modules/auxiliary/server/webkit_xslt_dropper.rb                 | 1 +
+ modules/auxiliary/spoof/dhcp/dhcpv6_dns_takeover.rb             | 1 +
+ modules/auxiliary/spoof/ipv6/ipv6_ra_dns_takeover.rb            | 1 +
+ modules/auxiliary/voip/cisco_cucdm_call_forward.rb              | 1 +
+ modules/auxiliary/voip/cisco_cucdm_speed_dials.rb               | 1 +
+ modules/post/hardware/automotive/pdt.rb                         | 1 +
+ modules/post/linux/dos/xen_420_dos.rb                           | 1 +
+ modules/post/linux/gather/haserl_read.rb                        | 1 +
+ modules/post/multi/sap/smdagent_get_properties.rb               | 1 +
+ modules/post/osx/escalate/tccbypass.rb                          | 1 +
+ modules/post/windows/gather/credentials/pulse_secure.rb         | 1 +
+ modules/post/windows/gather/credentials/teamviewer_passwords.rb | 1 +
+ modules/post/windows/gather/forensics/duqu_check.rb             | 1 +
+ modules/post/windows/gather/forensics/fanny_bmp_check.rb        | 1 +
+ 17 files changed, 17 insertions(+)
+
+commit 6e1597da12a14bf91bd77703104660e470b9e1d4
+Merge: 2170a4c5dd 7220954ee7
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Wed Dec 16 13:53:47 2026 -0700
+
+    Merge pull request #22312 from bwatters-r7/bump/payloads-2.0.262
+    
+    Update metasploit payloads to 2.0.262
+
+ Gemfile.lock                 | 4 ++--
+ metasploit-framework.gemspec | 2 +-
+ 2 files changed, 3 insertions(+), 3 deletions(-)
+
+commit 3ce2c8175688e3141aa89dc0c7e0b60c9ed0d52c
+Author: jaijaiswal <jaijaiswal112007@gmail.com>
+Date:   Thu Dec 17 01:35:40 2026 +0530
+
+    Use anonymous keyword forwarding in cve_2020_1472_zerologon
+
+ modules/auxiliary/admin/dcerpc/cve_2020_1472_zerologon.rb | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 2170a4c5dddc3c2aec20a189559929f17afcdb02
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Wed Dec 16 19:59:00 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 27aeb857755cdc31be025cb5ecfbfd4b4eb75cda
+Author: jaijaiswal <jaijaiswal112007@gmail.com>
+Date:   Thu Dec 17 01:24:58 2026 +0530
+
+    Fix lint issues in cisco_secure_acs_bypass and add Notes to tmlisten_traversal
+
+ .../admin/networking/cisco_secure_acs_bypass.rb          | 16 ++++++++--------
+ modules/auxiliary/admin/officescan/tmlisten_traversal.rb |  7 ++++++-
+ 2 files changed, 14 insertions(+), 9 deletions(-)
+
+commit 11f21d8490c48d9338f866020f48503a947233d7
+Merge: 74868e830d 2bc8322d62
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Wed Dec 16 12:50:13 2026 -0700
+
+    Merge pull request #22240 from Yeagerist0/fix/sap-bapi-user-create-report
+    
+    Fix NoMethodError that drops the created account in sap_soap_bapi_user_create1
+
+ modules/auxiliary/scanner/sap/sap_soap_bapi_user_create1.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 74868e830d22b0d5e4a4468090015f31d251edd0
+Merge: f1e2ae37a3 62fc3c3bd7
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Wed Dec 16 12:44:50 2026 -0700
+
+    Merge pull request #22239 from Yeagerist0/fix/ubee-ddw3611-non-matching-host
+    
+    Fix crashes in ubee_ddw3611 on hosts that are not a DDW3611
+
+ modules/auxiliary/scanner/snmp/ubee_ddw3611.rb | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 7f6f290c26b6cad50d08b3cfc1ac90779be08bd2
+Author: jaijaiswal <jaijaiswal112007@gmail.com>
+Date:   Thu Dec 17 00:54:15 2026 +0530
+
+    Add DisclosureDate to auxiliary/gather CVE modules
+
+ .../gather/acronis_cyber_protect_machine_info_disclosure.rb        | 1 +
+ .../auxiliary/gather/adobe_coldfusion_fileread_cve_2023_26360.rb   | 7 +++++--
+ modules/auxiliary/gather/android_htmlfileprovider.rb               | 1 +
+ modules/auxiliary/gather/android_stock_browser_uxss.rb             | 1 +
+ modules/auxiliary/gather/apache_rave_creds.rb                      | 1 +
+ modules/auxiliary/gather/argus_dvr_4_lfi_cve_2018_15745.rb         | 1 +
+ .../auxiliary/gather/checkpoint_gateway_fileread_cve_2024_24919.rb | 4 ++--
+ modules/auxiliary/gather/crushftp_authbypass_cve_2025_2825.rb      | 3 ++-
+ modules/auxiliary/gather/crushftp_fileread_cve_2024_4040.rb        | 3 ++-
+ modules/auxiliary/gather/enum_dns.rb                               | 1 +
+ modules/auxiliary/gather/firefox_pdfjs_file_theft.rb               | 1 +
+ modules/auxiliary/gather/manageengine_adaudit_plus_xnode_enum.rb   | 7 ++++---
+ .../auxiliary/gather/manageengine_datasecurity_plus_xnode_enum.rb  | 7 ++++---
+ modules/auxiliary/gather/netgear_password_disclosure.rb            | 1 +
+ modules/auxiliary/gather/peplink_bauth_sqli.rb                     | 1 +
+ modules/auxiliary/gather/rails_doubletap_file_read.rb              | 1 +
+ .../auxiliary/gather/solarwinds_servu_fileread_cve_2024_28995.rb   | 1 +
+ modules/auxiliary/gather/twonky_authbypass_logleak.rb              | 3 ++-
+ modules/auxiliary/gather/xymon_info.rb                             | 1 +
+ modules/auxiliary/gather/zimbra_ews_mailbox_access.rb              | 1 +
+ 20 files changed, 34 insertions(+), 13 deletions(-)
+
+commit f1e2ae37a344903a2f0107a9bbe1e0641f8e4204
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Wed Dec 16 19:42:51 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 495228489022fb3ca5dae11539dd35536e5c7a25
+Merge: d2f5f73f3c 3d676f6cb4
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Wed Dec 16 12:33:48 2026 -0700
+
+    Merge pull request #22238 from Yeagerist0/fix/etcd-open-key-error-prints
+    
+    Fix NoMethodError in etcd open_key_scanner when the keys request fails
+
+ modules/auxiliary/scanner/etcd/open_key_scanner.rb | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit d2f5f73f3c83257a82ea338b33caa71ea0253234
+Merge: 475fd0b469 32b9d1b4e8
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Wed Dec 16 12:32:31 2026 -0700
+
+    Merge pull request #22237 from Yeagerist0/fix/manageengine-pmp-store-credential
+    
+    Fix typo that loses the new Super Administrator credential in manageengine_pmp_privesc
+
+ modules/auxiliary/admin/http/manageengine_pmp_privesc.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 475fd0b469581e4a8550ab5562477084cf501d0b
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Wed Dec 16 18:59:19 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 44 +++++++++++++++++++++----------------------
+ 1 file changed, 22 insertions(+), 22 deletions(-)
+
+commit 6fa4853257e83e5d2872f0a05c55f74997daee63
+Merge: 7572573bbb cda355b618
+Author: h00die <h00die@github>
+Date:   Wed Dec 16 13:50:42 2026 -0500
+
+    Merge pull request #22361 from gargeya-dev/add-disclosure-date-dos-batch2
+    
+    Add DisclosureDate to remaining auxiliary/dos modules which have CVE references.
+
+ modules/auxiliary/dos/scada/allen_bradley_pccc.rb                     | 1 +
+ modules/auxiliary/dos/scada/siemens_siprotec4.rb                      | 1 +
+ modules/auxiliary/dos/solaris/lpd/cascade_delete.rb                   | 1 +
+ modules/auxiliary/dos/windows/smb/ms05_047_pnp.rb                     | 1 +
+ modules/auxiliary/dos/windows/smb/ms06_063_trans.rb                   | 1 +
+ modules/auxiliary/dos/windows/smb/ms09_001_write.rb                   | 1 +
+ modules/auxiliary/dos/windows/smb/ms09_050_smb2_negotiate_pidhigh.rb  | 1 +
+ modules/auxiliary/dos/windows/smb/ms09_050_smb2_session_logoff.rb     | 1 +
+ modules/auxiliary/dos/windows/smb/ms10_006_negotiate_response_loop.rb | 1 +
+ modules/auxiliary/dos/windows/smb/ms10_054_queryfs_pool_overflow.rb   | 1 +
+ modules/auxiliary/dos/windows/smb/ms11_019_electbowser.rb             | 1 +
+ 11 files changed, 11 insertions(+)
+
+commit 518a0b5bcd360109f79b1a4412ba54785ca7302f
+Author: jaijaiswal <jaijaiswal112007@gmail.com>
+Date:   Thu Dec 17 00:10:25 2026 +0530
+
+    Add DisclosureDate to auxiliary/admin CVE modules
+
+ modules/auxiliary/admin/android/google_play_store_uxss_xframe_rce.rb | 1 +
+ modules/auxiliary/admin/backupexec/dump.rb                           | 1 +
+ modules/auxiliary/admin/backupexec/registry.rb                       | 1 +
+ modules/auxiliary/admin/dcerpc/cve_2020_1472_zerologon.rb            | 1 +
+ modules/auxiliary/admin/dcerpc/cve_2022_26923_certifried.rb          | 3 ++-
+ modules/auxiliary/admin/edirectory/edirectory_dhost_cookie.rb        | 1 +
+ modules/auxiliary/admin/edirectory/edirectory_edirutil.rb            | 1 +
+ modules/auxiliary/admin/networking/cisco_asa_extrabacon.rb           | 1 +
+ modules/auxiliary/admin/networking/cisco_secure_acs_bypass.rb        | 1 +
+ modules/auxiliary/admin/officescan/tmlisten_traversal.rb             | 3 ++-
+ modules/auxiliary/admin/serverprotect/file.rb                        | 1 +
+ modules/auxiliary/admin/smb/samba_symlink_traversal.rb               | 1 +
+ modules/auxiliary/admin/smb/webexec_command.rb                       | 1 +
+ 13 files changed, 15 insertions(+), 2 deletions(-)
+
+commit 7572573bbb25d85b9b7aa3617ded266faa74cd01
+Merge: 3d03c4194a bc95ef5bb2
+Author: h00die <h00die@github>
+Date:   Wed Dec 16 13:45:17 2026 -0500
+
+    Merge pull request #22353 from aryamirani/fix-x11-spec-suffix
+    
+    Rename X11 specs so rspec runs them
+
+ spec/lib/rex/proto/x11/{connect.rb => connect_spec.rb}     |  0
+ .../lib/rex/proto/x11/{extensions.rb => extension_spec.rb} |  8 ++++----
+ spec/lib/rex/proto/x11/{window.rb => window_spec.rb}       |  0
+ spec/lib/rex/proto/x11/{xkeyboard.rb => xkeyboard_spec.rb} | 14 +++++++-------
+ spec/lib/rex/proto/{x11.rb => x11_spec.rb}                 |  6 +++---
+ 5 files changed, 14 insertions(+), 14 deletions(-)
+
+commit 5490225b56685a211cca4042bb454804504bda55
+Author: kx7m2qd <240281788+kx7m2qd@users.noreply.github.com>
+Date:   Wed Dec 16 23:42:28 2026 +0530
+
+    Accept firmware versions without a leading v
+    
+    Devices report it both ways, e.g. v1.10.7 and 1.1.11.
+
+ modules/auxiliary/scanner/ubiquiti/ubiquiti_discover.rb           | 4 ++--
+ spec/modules/auxiliary/scanner/ubiquiti/ubiquiti_discover_spec.rb | 4 ++++
+ 2 files changed, 6 insertions(+), 2 deletions(-)
+
+commit b8267aebb1259f06d747dfadc8f1c9a6be29b277
+Author: kx7m2qd <240281788+kx7m2qd@users.noreply.github.com>
+Date:   Wed Dec 16 23:33:41 2026 +0530
+
+    Only report the MAC of the scanned address
+    
+    Leave the MAC empty when no field matches the address, and don't write
+    to the host comments, the service info already has everything. Only set
+    os_sp when the firmware string has a version in it, it's used as a regex.
+
+ .../scanner/ubiquiti/ubiquiti_discover.rb          | 20 ++-----
+ .../scanner/ubiquiti/ubiquiti_discover_spec.rb     | 69 ++++++++++------------
+ 2 files changed, 37 insertions(+), 52 deletions(-)
+
+commit 77491619c319f29f036720f2d7bc489b1a571ca1
+Author: kx7m2qd <240281788+kx7m2qd@users.noreply.github.com>
+Date:   Wed Dec 16 23:12:11 2026 +0530
+
+    Handle hostile text in ubiquiti_discover replies
+    
+    Escape control characters in the verbose output, and limit the nesting of
+    the interface JSON so it can't make to_json raise.
+
+ modules/auxiliary/scanner/ubiquiti/ubiquiti_discover.rb     |  8 ++++++--
+ .../auxiliary/scanner/ubiquiti/ubiquiti_discover_spec.rb    | 13 +++++++++++++
+ 2 files changed, 19 insertions(+), 2 deletions(-)
+
+commit cda355b6185b52d12c9cafdb8d48c34a410590af
+Author: gargeya <293017851+gargeya-dev@users.noreply.github.com>
+Date:   Wed Dec 16 23:03:01 2026 +0530
+
+    Use earlier disclosure date for MS10-006 module
+    
+    The module references Laurent Gaffie's November 11, 2009 public advisory for CVE-2010-0017, predating the February 9, 2010 Microsoft bulletin. Use the earlier public disclosure date.
+    
+    Signed-off-by: gargeya <293017851+gargeya-dev@users.noreply.github.com>
+
+ modules/auxiliary/dos/windows/smb/ms10_006_negotiate_response_loop.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit d18f29526af54a0c1e3b5e05758f679f0042e53f
+Author: gargeya <293017851+gargeya-dev@users.noreply.github.com>
+Date:   Wed Dec 16 22:50:58 2026 +0530
+
+    Add DisclosureDate to remaining auxiliary/dos modules
+    
+    Add missing DisclosureDate metadata to the 11 remaining
+    modules/auxiliary/dos modules that cite a CVE, completing the
+    dos audit tracked by issue #22298. Dates were verified against the
+    CVE records and the original vendor advisories or public disclosures.
+    
+    Signed-off-by: gargeya <293017851+gargeya-dev@users.noreply.github.com>
+
+ modules/auxiliary/dos/scada/allen_bradley_pccc.rb                     | 1 +
+ modules/auxiliary/dos/scada/siemens_siprotec4.rb                      | 1 +
+ modules/auxiliary/dos/solaris/lpd/cascade_delete.rb                   | 1 +
+ modules/auxiliary/dos/windows/smb/ms05_047_pnp.rb                     | 1 +
+ modules/auxiliary/dos/windows/smb/ms06_063_trans.rb                   | 1 +
+ modules/auxiliary/dos/windows/smb/ms09_001_write.rb                   | 1 +
+ modules/auxiliary/dos/windows/smb/ms09_050_smb2_negotiate_pidhigh.rb  | 1 +
+ modules/auxiliary/dos/windows/smb/ms09_050_smb2_session_logoff.rb     | 1 +
+ modules/auxiliary/dos/windows/smb/ms10_006_negotiate_response_loop.rb | 1 +
+ modules/auxiliary/dos/windows/smb/ms10_054_queryfs_pool_overflow.rb   | 1 +
+ modules/auxiliary/dos/windows/smb/ms11_019_electbowser.rb             | 1 +
+ 11 files changed, 11 insertions(+)
+
+commit 3e544c81b4944216dad9112dde61a56f03072705
+Author: kx7m2qd <240281788+kx7m2qd@users.noreply.github.com>
+Date:   Wed Dec 16 22:38:17 2026 +0530
+
+    Pick the MAC of the scanned address
+    
+    Fall back to the 0x2f MAC when the reply has none for that address.
+
+ modules/auxiliary/scanner/ubiquiti/ubiquiti_discover.rb   | 15 ++++++++++-----
+ .../auxiliary/scanner/ubiquiti/ubiquiti_discover_spec.rb  |  8 +++++++-
+ 2 files changed, 17 insertions(+), 6 deletions(-)
+
+commit e4906cab01bbba404753899392919324dba618cb
+Author: kx7m2qd <240281788+kx7m2qd@users.noreply.github.com>
+Date:   Wed Dec 16 22:34:08 2026 +0530
+
+    Store interfaces as hashes in ubiquiti_discover
+    
+    Also from h00die's review: parse 0x0e and 0x0f, take the host MAC from
+    0x2f, print each field when verbose, and report the app version and the
+    full JSON on the host.
+
+ .../scanner/ubiquiti/ubiquiti_discover.rb          | 174 ++++++++++++++-------
+ .../scanner/ubiquiti/ubiquiti_discover_spec.rb     |  59 ++++++-
+ 2 files changed, 166 insertions(+), 67 deletions(-)
+
+commit 3d03c4194a2570b51317ebae274becd782aacd4e
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Wed Dec 16 16:50:22 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 44 +++++++++++++++++++++----------------------
+ 1 file changed, 22 insertions(+), 22 deletions(-)
+
+commit 05ef64373ffe4462c67ccbe7e5aeafe0f2b08424
+Author: kx7m2qd <240281788+kx7m2qd@users.noreply.github.com>
+Date:   Wed Dec 16 22:17:52 2026 +0530
+
+    Skip short MAC and IP fields in ubiquiti_discover
+    
+    The 0x02 field raised NoMethodError when it was too short. Use the same
+    helper as the newer fields, and stub report_host in the parsing specs.
+
+ modules/auxiliary/scanner/ubiquiti/ubiquiti_discover.rb           | 3 +--
+ spec/modules/auxiliary/scanner/ubiquiti/ubiquiti_discover_spec.rb | 8 ++++++++
+ 2 files changed, 9 insertions(+), 2 deletions(-)
+
+commit be67e86ae9eff768c5c5505192fdbaa0ead4d88c
+Merge: a67f2ada5b 9b1fd5695e
+Author: h00die <h00die@github>
+Date:   Wed Dec 16 11:40:03 2026 -0500
+
+    Merge pull request #22300 from jaijaiswal-ctrl/add-disclosure-dates-admin-http
+    
+    Add DisclosureDate to nginx_source_disclosure and aux/admin/http modules which have a CVE to reference.
+
+ modules/auxiliary/admin/http/cnpilot_r_cmd_exec.rb              | 1 +
+ modules/auxiliary/admin/http/cnpilot_r_fpt.rb                   | 1 +
+ modules/auxiliary/admin/http/contentkeeper_fileaccess.rb        | 1 +
+ modules/auxiliary/admin/http/iomega_storcenterpro_sessionid.rb  | 1 +
+ modules/auxiliary/admin/http/jboss_bshdeployer.rb               | 1 +
+ modules/auxiliary/admin/http/jboss_deploymentfilerepository.rb  | 1 +
+ modules/auxiliary/admin/http/nacos_auth_bypass.rb               | 5 ++++-
+ modules/auxiliary/admin/http/novell_file_reporter_filedelete.rb | 1 +
+ modules/auxiliary/admin/http/typo3_sa_2010_020.rb               | 1 +
+ modules/auxiliary/admin/http/ulterius_file_download.rb          | 1 +
+ modules/auxiliary/scanner/http/nginx_source_disclosure.rb       | 4 +++-
+ 11 files changed, 16 insertions(+), 2 deletions(-)
+
+commit a67f2ada5b0e0a113aeb5e8f9e81fdaa93d11540
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Wed Dec 16 16:34:21 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 9ac16543448b93aeecf61ea0dc0f18a168d06401
+Author: kx7m2qd <240281788+kx7m2qd@users.noreply.github.com>
+Date:   Wed Dec 16 21:59:01 2026 +0530
+
+    Report host details in ubiquiti_discover
+    
+    The module only passed what it learned to report_service, so the
+    host entry stayed empty. Report the MAC, name, model and firmware
+    version on the host too.
+    
+    Also parse the field types newer devices send, using the sample from
+    issue 22359 and Nmap's ubiquiti-discovery.nse. 0x0e and 0x0f are
+    still skipped because their meaning isn't clear.
+    
+    Fixes #22359
+
+ .../scanner/ubiquiti/ubiquiti_discover.rb          | 58 ++++++++++++++-
+ .../scanner/ubiquiti/ubiquiti_discover_spec.rb     | 84 ++++++++++++++++++++++
+ 2 files changed, 141 insertions(+), 1 deletion(-)
+
+commit 1fa7ebea7e73ec0d356a0b712d34397582ba8bb8
+Merge: 95dde59b22 870d86e645
+Author: h00die <h00die@github>
+Date:   Wed Dec 16 11:24:44 2026 -0500
+
+    Merge pull request #22346 from aryamirani/fix-ubiquiti-discover-tlv-mac
+    
+    Fix TLV length and MAC formatting in ubiquiti_discover
+
+ .../scanner/ubiquiti/ubiquiti_discover.rb          | 18 +++---
+ .../scanner/ubiquiti/ubiquiti_discover_spec.rb     | 64 ++++++++++++++++++++++
+ 2 files changed, 72 insertions(+), 10 deletions(-)
+
+commit 95dde59b22d2a9350d1621ea369233d464a096b2
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Wed Dec 16 15:47:16 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 112 ++++++++++++++++++++++++++++++++----------
+ 1 file changed, 87 insertions(+), 25 deletions(-)
+
+commit 0fb4f8fc2dba79070effc08492ac6b9f741274fc
+Merge: 6bf33526e1 361dc00962
+Author: h00die <h00die@github>
+Date:   Wed Dec 16 10:37:54 2026 -0500
+
+    Merge pull request #22306 from gargeya-dev/add-disclosure-date-dos-batch1
+    
+    Add DisclosureDate to auxiliary/dos CVE modules
+
+ modules/auxiliary/dos/dhcp/isc_dhcpd_clientid.rb                | 1 +
+ modules/auxiliary/dos/freebsd/nfsd/nfsd_mount.rb                | 1 +
+ modules/auxiliary/dos/http/ms15_034_ulonglongadd.rb             | 1 +
+ modules/auxiliary/dos/http/tautulli_shutdown_exec.rb            | 3 ++-
+ modules/auxiliary/dos/http/ua_parser_js_redos.rb                | 1 +
+ modules/auxiliary/dos/http/wordpress_directory_traversal_dos.rb | 1 +
+ modules/auxiliary/dos/http/ws_dos.rb                            | 2 +-
+ modules/auxiliary/dos/misc/memcached.rb                         | 1 +
+ modules/auxiliary/dos/rpc/rpcbomb.rb                            | 2 +-
+ modules/auxiliary/dos/samba/lsa_addprivs_heap.rb                | 1 +
+ modules/auxiliary/dos/samba/lsa_transnames_heap.rb              | 1 +
+ modules/auxiliary/dos/samba/read_nttrans_ea_list.rb             | 1 +
+ 12 files changed, 13 insertions(+), 3 deletions(-)
+
+commit 6bf33526e19ac546ccdf51d211b11f03fdb81956
+Merge: 6a7a121b61 b3afab1a8d
+Author: Christophe De La Fuente <56716719+cdelafuente-r7@users.noreply.github.com>
+Date:   Wed Dec 16 16:32:13 2026 +0100
+
+    Merge pull request #22122 from dheiland-r7/feature/f5-bigip-cve-2026-94127
+    
+    Add F5 BIG-IP APM OAuth RCE module (CVE-2026-94127)
+
+ .../http/f5_bigip_apm_oauth_rce_cve_2026_94127.md  | 273 ++++++++++
+ .../http/f5_bigip_apm_oauth_rce_cve_2026_94127.rb  | 593 +++++++++++++++++++++
+ 2 files changed, 866 insertions(+)
+
+commit 6a7a121b61e261a6d585d17ddea8bfc20d2d2d0a
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Wed Dec 16 15:25:16 2026 +0000
+
+    Bump version of framework to 6.5.16
+
+ Gemfile.lock                        |  2 +-
+ LICENSE_GEMS                        | 12 ++++++------
+ lib/metasploit/framework/version.rb |  2 +-
+ 3 files changed, 8 insertions(+), 8 deletions(-)
+
+commit 870d86e645f73a0ec41f88d0d850b93c78b69d76
+Author: Arya Mirani <aryamirani06@gmail.com>
+Date:   Wed Dec 16 20:50:34 2026 +0530
+
+    Test a valid MAC only field in the ubiquiti_discover spec
+
+ spec/modules/auxiliary/scanner/ubiquiti/ubiquiti_discover_spec.rb | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+commit 97038a336b23c4c89c3d51535ced4304c2a28890
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Wed Dec 16 15:10:12 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 69 ++++++++++++++++++++++++++++++++++++++++++-
+ 1 file changed, 68 insertions(+), 1 deletion(-)
+
+commit dee8e028eaf541c7347fc640e8ac283655982ee7
+Merge: f7e0790b2d f84b7c6d48
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Wed Dec 16 15:01:17 2026 +0000
+
+    Merge pull request #22266 from ChristiaanB33k/cve-2026-142748-iis-nemesiis
+    
+    Add exploit/windows/iis/iis_nemesiis for CVE-2026-142748 (NemesIIS)
+
+ .../modules/exploit/windows/iis/iis_nemesiis.md    | 149 ++++++
+ modules/exploits/windows/iis/iis_nemesiis.rb       | 498 +++++++++++++++++++++
+ .../exploits/windows/iis/iis_nemesiis_spec.rb      | 120 +++++
+ 3 files changed, 767 insertions(+)
+
+commit f7e0790b2d355f6a719e7a20186aca6bd5bdd552
+Merge: 65f44ab4af f9abe7ee6a
+Author: h00die <h00die@github>
+Date:   Wed Dec 16 09:59:51 2026 -0500
+
+    Merge pull request #22352 from aryamirani/fix-redis-extractor-require-csv
+    
+    Require csv in redis_extractor to prevent a crash when no database is connected.
+
+ modules/auxiliary/gather/redis_extractor.rb | 2 ++
+ 1 file changed, 2 insertions(+)
+
+commit b07c4d31aff833fa9c909a9145ae74bf504d8192
+Author: Arya Mirani <aryamirani06@gmail.com>
+Date:   Wed Dec 16 20:07:04 2026 +0530
+
+    Ignore MAC fields that aren't six bytes in ubiquiti_discover
+
+ modules/auxiliary/scanner/ubiquiti/ubiquiti_discover.rb           | 2 +-
+ spec/modules/auxiliary/scanner/ubiquiti/ubiquiti_discover_spec.rb | 7 +++++++
+ 2 files changed, 8 insertions(+), 1 deletion(-)
+
+commit 3550eebae98a0c3bd1a6e1cdf97e7ccc5446a9cb
+Author: Arya Mirani <aryamirani06@gmail.com>
+Date:   Wed Dec 16 19:39:41 2026 +0530
+
+    Don't crash ubiquiti_discover on replies without MACs or IPs
+    
+    The empty list was deleted from the hash before being sorted, so a reply
+    without a MAC or IP field raised NoMethodError on nil.
+
+ modules/auxiliary/scanner/ubiquiti/ubiquiti_discover.rb           | 8 ++------
+ spec/modules/auxiliary/scanner/ubiquiti/ubiquiti_discover_spec.rb | 7 +++++++
+ 2 files changed, 9 insertions(+), 6 deletions(-)
+
+commit bc95ef5bb2633d75470ad489c1330d376811747e
+Author: Arya Mirani <aryamirani06@gmail.com>
+Date:   Wed Dec 16 19:29:06 2026 +0530
+
+    Describe the X11 response examples
+
+ spec/lib/rex/proto/x11/extension_spec.rb | 2 +-
+ spec/lib/rex/proto/x11/xkeyboard_spec.rb | 6 +++---
+ spec/lib/rex/proto/x11_spec.rb           | 2 +-
+ 3 files changed, 5 insertions(+), 5 deletions(-)
+
+commit 65f44ab4afa55e4d0d0a3dedf0ee1d19020e882a
+Merge: e92c3bdb3d 636eb217ef
+Author: cgranleese-r7 <69522014+cgranleese-r7@users.noreply.github.com>
+Date:   Wed Dec 16 13:56:56 2026 +0000
+
+    Merge pull request #22330 from aryamirani/fix-mqtt-no-connack
+    
+    Don't crash MQTT login when no CONNACK arrives
+
+ lib/rex/proto/mqtt/client.rb           |  2 ++
+ spec/lib/rex/proto/mqtt/client_spec.rb | 23 +++++++++++++++++++++++
+ 2 files changed, 25 insertions(+)
+
+commit 59f02f01f2bde75cec0c720b4aeb18690ffa9b2e
+Author: Arya Mirani <aryamirani06@gmail.com>
+Date:   Wed Dec 16 19:17:10 2026 +0530
+
+    Stop on truncated TLV fields in ubiquiti_discover
+    
+    A field that claims more bytes than the reply has left, or a header cut
+    short, is no longer read. Add a module spec.
+
+ .../scanner/ubiquiti/ubiquiti_discover.rb          |  4 +-
+ .../scanner/ubiquiti/ubiquiti_discover_spec.rb     | 44 ++++++++++++++++++++++
+ 2 files changed, 47 insertions(+), 1 deletion(-)
+
+commit b3afab1a8d96eeb1c626fe088852fb717e8f06be
+Author: cdelafuente-r7 <cdelafuente-r7@github>
+Date:   Wed Dec 16 14:44:15 2026 +0100
+
+    Delay BIG-IP payload until TMM recovers
+    
+    Adds a target-side recovery delay, keeps the payload handler active during the delay, and informs the operator that the wait is expected
+
+ .../exploit/linux/http/f5_bigip_apm_oauth_rce_cve_2026_94127.md  | 2 ++
+ .../exploits/linux/http/f5_bigip_apm_oauth_rce_cve_2026_94127.rb | 9 +++++----
+ 2 files changed, 7 insertions(+), 4 deletions(-)
+
+commit 12b26c342b2f059cc3090837435953e0e0408a23
+Author: Arya Mirani <aryamirani06@gmail.com>
+Date:   Wed Dec 16 08:46:47 2026 +0530
+
+    Rename X11 specs so rspec runs them
+    
+    These five X11 spec files had no _spec suffix, so the default rspec
+    pattern never picked them up and they went stale. Rename them and update
+    the assertions to the current class and field names.
+
+ spec/lib/rex/proto/x11/{connect.rb => connect_spec.rb}      | 0
+ spec/lib/rex/proto/x11/{extensions.rb => extension_spec.rb} | 6 +++---
+ spec/lib/rex/proto/x11/{window.rb => window_spec.rb}        | 0
+ spec/lib/rex/proto/x11/{xkeyboard.rb => xkeyboard_spec.rb}  | 8 ++++----
+ spec/lib/rex/proto/{x11.rb => x11_spec.rb}                  | 4 ++--
+ 5 files changed, 9 insertions(+), 9 deletions(-)
+
+commit f9abe7ee6ab515f3e0176ebacd5e1bc208ca5709
+Author: Arya Mirani <aryamirani06@gmail.com>
+Date:   Wed Dec 16 01:50:15 2026 +0530
+
+    Require csv in redis_extractor
+
+ modules/auxiliary/gather/redis_extractor.rb | 2 ++
+ 1 file changed, 2 insertions(+)
+
+commit 4a582641e29f3e7991b2af7f5ae65786d6404507
+Author: Arya Mirani <aryamirani06@gmail.com>
+Date:   Tue Dec 15 10:50:36 2026 +0530
+
+    Fix TLV length and MAC formatting in ubiquiti_discover
+    
+    The TLV header is 3 bytes but 4 were subtracted from the remaining
+    length, so trailing fields could be dropped, and MAC bytes lost their
+    leading zero (4:18:d6:a:b:c).
+
+ modules/auxiliary/scanner/ubiquiti/ubiquiti_discover.rb | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit f84b7c6d48eb6dcd73c965225589ee8c69a53ef8
+Author: adfoster-r7 <adfoster-r7@github>
+Date:   Wed Dec 16 12:03:23 2026 +0000
+
+    Verify check and run scenarios work
+
+ .../modules/exploit/windows/iis/iis_nemesiis.md    |  87 ++++++++++++++-
+ modules/exploits/windows/iis/iis_nemesiis.rb       |  99 ++++++++---------
+ .../exploits/windows/iis/iis_nemesiis_spec.rb      | 120 +++++++++++++++++++++
+ 3 files changed, 256 insertions(+), 50 deletions(-)
+
+commit e92c3bdb3d2afd397a955048efa8bd827b26069b
+Merge: 28f86946d0 055fe8e369
+Author: Christophe De La Fuente <56716719+cdelafuente-r7@users.noreply.github.com>
+Date:   Wed Dec 16 11:03:03 2026 +0100
+
+    Merge pull request #22053 from Yeagerist0/rpc-job-specs
+    
+    Add specs for the job RPC endpoints
+
+ spec/lib/msf/core/rpc/v10/rpc_job_spec.rb | 109 ++++++++++++++++++++++++++++++
+ 1 file changed, 109 insertions(+)
+
+commit e6d407fa09fa27dc6bb8d7bc6f01a57cd79be32b
+Author: Christiaan <ai_bot@mac-1.home>
+Date:   Wed Dec 16 09:33:56 2026 +0100
+
+    Address CodeRabbit architecture findings on iis_nemesiis
+    
+    - Validate the target-reported cleanup path before handing it to
+      FileDropper: it must name this attempt's own nonce artifact as the
+      final path component under a plain Windows path built from
+      shell-inert characters; anything else is left for manual cleanup
+    - Scope the check-proven WinSxS directory to the checked RHOST/RPORT
+      so a repointed instance falls back to the full candidate list
+    - Make the delivery flag sticky: a non-matching callback can no longer
+      revoke a recorded payload send and skip cleanup registration
+    - Sanitize the hostname captured in check to printable ASCII before it
+      reaches the console message
+    - Refresh the module documentation (per-run random marker/headers, 46
+      candidate directories, cleanup behavior)
+
+ .../modules/exploit/windows/iis/iis_nemesiis.md    |  5 +-
+ modules/exploits/windows/iis/iis_nemesiis.rb       | 55 +++++++++++++++++++---
+ 2 files changed, 51 insertions(+), 9 deletions(-)
+
+commit 636eb217ef80d126d1d34dd42197f8b9deef7f14
+Author: Arya Mirani <aryamirani06@gmail.com>
+Date:   Wed Dec 16 10:18:19 2026 +0530
+
+    Add a spec for the MQTT client CONNACK handling
+
+ spec/lib/rex/proto/mqtt/client_spec.rb | 23 +++++++++++++++++++++++
+ 1 file changed, 23 insertions(+)
+
+commit e393d3f9559dedd63e4647aea67b5be1cf730ef9
+Author: Arya Mirani <aryamirani06@gmail.com>
+Date:   Tue Dec 15 10:50:36 2026 +0530
+
+    Don't crash MQTT login when no CONNACK arrives
+    
+    get_once returns nil on read timeout and MQTT::Packet.parse(nil) raised
+    NoMethodError, so scanner/mqtt/connect died. Raise Timeout::Error,
+    which the scanner and login scanner already handle.
+
+ lib/rex/proto/mqtt/client.rb | 2 ++
+ 1 file changed, 2 insertions(+)
