@@ -1,0 +1,439 @@
+commit 14b09eff8c28340b3652e107c20dbe06a23601c6
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Fri Dec 18 15:53:29 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 50 +++++++++++++++++++++----------------------
+ 1 file changed, 25 insertions(+), 25 deletions(-)
+
+commit 74b90fe646d9164dd4fbd8dd2646d1d6cb7f6def
+Merge: 4a9f545964 56f107e0ff
+Author: h00die <h00die@github>
+Date:   Fri Dec 18 10:44:39 2026 -0500
+
+    Merge pull request #22380 from jaijaiswal-ctrl/add-disclosure-dates-scanner-http-1
+    
+    Add DisclosureDate to epmp1000, hp_imc, and other http scanner modules with CVEs
+
+ modules/auxiliary/scanner/http/epmp1000_get_chart_cmd_exec.rb    | 1 +
+ modules/auxiliary/scanner/http/epmp1000_ping_cmd_exec.rb         | 3 ++-
+ modules/auxiliary/scanner/http/epmp1000_reset_pass.rb            | 1 +
+ .../auxiliary/scanner/http/fortimail_login_bypass_detection.rb   | 9 ++++++---
+ modules/auxiliary/scanner/http/gavazzi_em_login_loot.rb          | 1 +
+ modules/auxiliary/scanner/http/glassfish_login.rb                | 3 ++-
+ modules/auxiliary/scanner/http/goahead_traversal.rb              | 1 +
+ .../auxiliary/scanner/http/groupwise_agents_http_traversal.rb    | 1 +
+ modules/auxiliary/scanner/http/host_header_injection.rb          | 1 +
+ .../scanner/http/hp_imc_bims_downloadservlet_traversal.rb        | 1 +
+ .../scanner/http/hp_imc_faultdownloadservlet_traversal.rb        | 1 +
+ .../scanner/http/hp_imc_ictdownloadservlet_traversal.rb          | 1 +
+ 12 files changed, 19 insertions(+), 5 deletions(-)
+
+commit 56f107e0ffb92f64ddc8f5fa9935ff473655811e
+Author: jaijaiswal <jaijaiswal112007@gmail.com>
+Date:   Fri Dec 18 20:31:28 2026 +0530
+
+    Replace mismatched CVE with EDB-38776 and set DisclosureDate to 2015-11-19
+
+ modules/auxiliary/scanner/http/epmp1000_ping_cmd_exec.rb | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 4a9f545964aecb346f0fa233f1738219efab76a1
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Fri Dec 18 14:49:08 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 142 +++++++++++++++++++++++++++++++-----------
+ 1 file changed, 106 insertions(+), 36 deletions(-)
+
+commit ad8e998c2e402b07985866be6e4f25fef45c3240
+Merge: cf11b578ce 90bab8c3fb
+Author: h00die <h00die@github>
+Date:   Fri Dec 18 09:39:21 2026 -0500
+
+    Merge pull request #22388 from gargeya-dev/add-disclosure-date-scanner-non-http-batch5
+    
+    Add DisclosureDate to non-HTTP scanner modules with CVEs
+
+ modules/auxiliary/scanner/postgres/postgres_login.rb   | 7 ++++---
+ modules/auxiliary/scanner/rservices/rexec_login.rb     | 8 +++++++-
+ modules/auxiliary/scanner/rservices/rlogin_login.rb    | 8 +++++++-
+ modules/auxiliary/scanner/rservices/rsh_login.rb       | 8 +++++++-
+ modules/auxiliary/scanner/smb/psexec_loggedin_users.rb | 8 +++++++-
+ modules/auxiliary/scanner/smb/smb_login.rb             | 6 ++++++
+ modules/auxiliary/scanner/smtp/smtp_enum.rb            | 8 +++++++-
+ modules/auxiliary/scanner/smtp/smtp_relay.rb           | 8 +++++++-
+ modules/auxiliary/scanner/snmp/snmp_enum.rb            | 1 +
+ modules/auxiliary/scanner/snmp/snmp_login.rb           | 1 +
+ modules/auxiliary/scanner/ssh/ssh_login.rb             | 6 ++++++
+ 11 files changed, 60 insertions(+), 9 deletions(-)
+
+commit cf11b578ceda931940483bf80dba1752bd7367bf
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Fri Dec 18 14:28:48 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 64 +++++++++++++++++++++----------------------
+ 1 file changed, 32 insertions(+), 32 deletions(-)
+
+commit 90bab8c3fb3809790656a2340d405cb40a178844
+Author: gargeya <293017851+gargeya-dev@users.noreply.github.com>
+Date:   Fri Dec 18 19:52:09 2026 +0530
+
+    Declare psexec configuration changes
+    
+    Add CONFIG_CHANGES to the psexec_loggedin_users side effects so operators are warned that SERVICE_PERSIST can leave an auto-start service.
+    
+    Signed-off-by: gargeya <293017851+gargeya-dev@users.noreply.github.com>
+
+ modules/auxiliary/scanner/smb/psexec_loggedin_users.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 4cbcfd16aaac597457dc6d609a5f45b3633766aa
+Merge: 3010326298 932a3502a3
+Author: h00die <h00die@github>
+Date:   Fri Dec 18 09:19:40 2026 -0500
+
+    Merge pull request #22386 from jaijaiswal-ctrl/add-disclosure-dates-scanner-http-3
+    
+    Add DisclosureDate to novell_mdm, rails, tomcat, and wordpress http scanner modules with CVEs
+
+ modules/auxiliary/scanner/http/novell_mdm_creds.rb          | 3 ++-
+ modules/auxiliary/scanner/http/options.rb                   | 1 +
+ modules/auxiliary/scanner/http/rails_json_yaml_scanner.rb   | 1 +
+ modules/auxiliary/scanner/http/rails_xml_yaml_scanner.rb    | 1 +
+ modules/auxiliary/scanner/http/rewrite_proxy_bypass.rb      | 1 +
+ modules/auxiliary/scanner/http/rips_traversal.rb            | 1 +
+ modules/auxiliary/scanner/http/titan_ftp_admin_pwd.rb       | 1 +
+ modules/auxiliary/scanner/http/tomcat_enum.rb               | 3 ++-
+ modules/auxiliary/scanner/http/tomcat_mgr_login.rb          | 3 ++-
+ modules/auxiliary/scanner/http/tplink_traversal_noauth.rb   | 3 ++-
+ modules/auxiliary/scanner/http/trace.rb                     | 1 +
+ modules/auxiliary/scanner/http/wangkongbao_traversal.rb     | 1 +
+ modules/auxiliary/scanner/http/webdav_internal_ip.rb        | 1 +
+ modules/auxiliary/scanner/http/wordpress_ghost_scanner.rb   | 1 +
+ modules/auxiliary/scanner/http/wordpress_login_enum.rb      | 3 ++-
+ modules/auxiliary/scanner/http/wordpress_pingback_access.rb | 1 +
+ 16 files changed, 21 insertions(+), 5 deletions(-)
+
+commit 264f438dec1b11550b47760bfddb25c2a2ba899f
+Author: gargeya <293017851+gargeya-dev@users.noreply.github.com>
+Date:   Fri Dec 18 19:32:17 2026 +0530
+
+    Add DisclosureDate to non-HTTP scanner batch 5
+    
+    Add DisclosureDate metadata to 11 non-HTTP scanner modules citing generic pre-2000 CVEs.
+    
+    Signed-off-by: gargeya <293017851+gargeya-dev@users.noreply.github.com>
+
+ modules/auxiliary/scanner/postgres/postgres_login.rb   | 7 ++++---
+ modules/auxiliary/scanner/rservices/rexec_login.rb     | 8 +++++++-
+ modules/auxiliary/scanner/rservices/rlogin_login.rb    | 8 +++++++-
+ modules/auxiliary/scanner/rservices/rsh_login.rb       | 8 +++++++-
+ modules/auxiliary/scanner/smb/psexec_loggedin_users.rb | 8 +++++++-
+ modules/auxiliary/scanner/smb/smb_login.rb             | 6 ++++++
+ modules/auxiliary/scanner/smtp/smtp_enum.rb            | 8 +++++++-
+ modules/auxiliary/scanner/smtp/smtp_relay.rb           | 8 +++++++-
+ modules/auxiliary/scanner/snmp/snmp_enum.rb            | 1 +
+ modules/auxiliary/scanner/snmp/snmp_login.rb           | 1 +
+ modules/auxiliary/scanner/ssh/ssh_login.rb             | 6 ++++++
+ 11 files changed, 60 insertions(+), 9 deletions(-)
+
+commit 301032629806121f5fd3d3c2595c9e54dd031e1f
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Fri Dec 18 13:56:44 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 116 +++++++++++++++++++++++++++++-------------
+ 1 file changed, 82 insertions(+), 34 deletions(-)
+
+commit 451276b702db5bd9aa83d46fdee98614a34d20df
+Merge: 669985ba9e ff7c5b5d95
+Author: h00die <h00die@github>
+Date:   Fri Dec 18 08:48:11 2026 -0500
+
+    Merge pull request #22383 from gargeya-dev/add-disclosure-date-scanner-non-http-batch4
+    
+    Add DisclosureDate to non-HTTP scanner modules with CVEs
+
+ modules/auxiliary/scanner/snmp/cnpilot_r_snmp_loot.rb       |  1 +
+ modules/auxiliary/scanner/snmp/epmp1000_snmp_loot.rb        |  1 +
+ modules/auxiliary/scanner/ssh/ssh_enumusers.rb              |  1 +
+ modules/auxiliary/scanner/ssh/ssh_version.rb                |  8 +++++++-
+ modules/auxiliary/scanner/telnet/telnet_encrypt_overflow.rb | 11 +++++++++--
+ modules/auxiliary/scanner/telnet/telnet_ruggedcom.rb        |  7 ++++---
+ modules/auxiliary/scanner/varnish/varnish_cli_file_read.rb  |  6 ++++++
+ modules/auxiliary/scanner/varnish/varnish_cli_login.rb      |  8 +++++++-
+ modules/auxiliary/scanner/vmware/vmware_server_dir_trav.rb  |  1 +
+ modules/auxiliary/scanner/vnc/ard_root_pw.rb                |  8 +++++++-
+ modules/auxiliary/scanner/vnc/vnc_none_auth.rb              |  8 +++++++-
+ 11 files changed, 51 insertions(+), 9 deletions(-)
+
+commit 932a3502a35664ec43bbfa1d681a506e305a359a
+Author: jaijaiswal <jaijaiswal112007@gmail.com>
+Date:   Fri Dec 18 19:11:10 2026 +0530
+
+    Update wordpress_pingback_access DisclosureDate to 2013-01-24
+
+ modules/auxiliary/scanner/http/wordpress_pingback_access.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 669985ba9e10d6f5b84ecdb2910ed0d106adc705
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Fri Dec 18 12:59:33 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 190 +++++++++++++++++++++---------------------
+ 1 file changed, 97 insertions(+), 93 deletions(-)
+
+commit 3b6289971826cc3ee17aa20a406477536d435288
+Merge: 8c44242283 8c060aa8c2
+Author: h00die <h00die@github>
+Date:   Fri Dec 18 07:50:53 2026 -0500
+
+    Merge pull request #22378 from gargeya-dev/add-disclosure-date-scanner-non-http-batch3
+    
+    Add DisclosureDate to non-HTTP scanner modules which have CVEs
+
+ .../auxiliary/scanner/postgres/postgres_dbname_flag_injection.rb | 7 ++++---
+ modules/auxiliary/scanner/rdp/ms12_020_check.rb                  | 7 ++++---
+ modules/auxiliary/scanner/sap/sap_hostctrl_getcomputersystem.rb  | 1 +
+ modules/auxiliary/scanner/sap/sap_soap_rfc_system_info.rb        | 5 +++--
+ .../auxiliary/scanner/scada/indusoft_ntwebserver_fileaccess.rb   | 6 ++++++
+ modules/auxiliary/scanner/scada/moxa_discover.rb                 | 7 ++++---
+ modules/auxiliary/scanner/scada/sielco_winlog_fileaccess.rb      | 7 ++++---
+ modules/auxiliary/scanner/smb/smb_enum_gpp.rb                    | 6 ++++++
+ modules/auxiliary/scanner/smb/smb_ms17_010.rb                    | 9 +++++----
+ modules/auxiliary/scanner/smb/smb_uninit_cred.rb                 | 9 +++++----
+ modules/auxiliary/scanner/snmp/arris_dg950.rb                    | 1 +
+ 11 files changed, 43 insertions(+), 22 deletions(-)
+
+commit 8c44242283683f1665a4695ebf07ac81483f1516
+Merge: a4ae71b705 2cba0ff4fe
+Author: h00die <h00die@github>
+Date:   Fri Dec 18 07:44:10 2026 -0500
+
+    Merge pull request #22382 from jaijaiswal-ctrl/add-disclosure-dates-scanner-http-2
+    
+    Add DisclosureDate to several modules which have CVEs
+
+ .../scanner/http/hp_imc_reportimgservlt_traversal.rb  |  1 +
+ .../scanner/http/hp_imc_som_file_download.rb          |  1 +
+ modules/auxiliary/scanner/http/http_login.rb          |  1 +
+ .../scanner/http/httpdasm_directory_traversal.rb      |  1 +
+ modules/auxiliary/scanner/http/iis_internal_ip.rb     |  1 +
+ modules/auxiliary/scanner/http/jboss_status.rb        |  3 ++-
+ modules/auxiliary/scanner/http/jboss_vulnscan.rb      |  1 +
+ modules/auxiliary/scanner/http/jenkins_command.rb     |  1 +
+ .../auxiliary/scanner/http/joomla_bruteforce_login.rb |  3 ++-
+ .../auxiliary/scanner/http/linknat_vos_traversal.rb   |  1 +
+ .../auxiliary/scanner/http/linksys_e1500_traversal.rb |  3 ++-
+ .../scanner/http/litespeed_source_disclosure.rb       |  4 +++-
+ .../scanner/http/meteocontrol_weblog_extractadmin.rb  |  1 +
+ .../scanner/http/ms09_020_webdav_unicode_bypass.rb    |  1 +
+ .../scanner/http/ms15_034_http_sys_memory_dump.rb     |  1 +
+ modules/auxiliary/scanner/http/nagios_xi_scanner.rb   | 19 ++++++++++---------
+ .../scanner/http/netgear_sph200d_traversal.rb         |  3 ++-
+ 17 files changed, 32 insertions(+), 14 deletions(-)
+
+commit 621858c335217aadb99d77a9791cf3929653d372
+Author: jaijaiswal <jaijaiswal112007@gmail.com>
+Date:   Fri Dec 18 17:48:13 2026 +0530
+
+    Set epmp1000_ping_cmd_exec DisclosureDate to 2015-11-28
+
+ modules/auxiliary/scanner/http/epmp1000_ping_cmd_exec.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit a4ae71b705b76a534d7e7438d76849dd7bf5075b
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Fri Dec 18 12:10:09 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 44 +++++++++++++++++++++----------------------
+ 1 file changed, 22 insertions(+), 22 deletions(-)
+
+commit ff7c5b5d9532864596a1f952762f12484137019c
+Author: gargeya <293017851+gargeya-dev@users.noreply.github.com>
+Date:   Fri Dec 18 17:34:16 2026 +0530
+
+    Revert remaining author comment from batch 4
+    
+    Remove the last author role comment added in batch 4 so the PR contains only DisclosureDate and Notes changes.
+    
+    Signed-off-by: gargeya <293017851+gargeya-dev@users.noreply.github.com>
+
+ modules/auxiliary/scanner/telnet/telnet_ruggedcom.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit b03aafa30138f07e7ec0ebc7fd00d6fbd3f5e003
+Merge: 6b9b599a52 aaf8fc270b
+Author: h00die <h00die@github>
+Date:   Fri Dec 18 07:01:37 2026 -0500
+
+    Merge pull request #22379 from jaijaiswal-ctrl/add-disclosure-dates-scanner-http-5
+    
+    Add DisclosureDate to several modules with CVEs
+
+ modules/auxiliary/scanner/http/wordpress_xmlrpc_login.rb              | 1 +
+ modules/auxiliary/scanner/http/wp_dukapress_file_read.rb              | 1 +
+ modules/auxiliary/scanner/http/wp_gimedia_library_file_read.rb        | 1 +
+ modules/auxiliary/scanner/http/wp_mobile_pack_info_disclosure.rb      | 1 +
+ modules/auxiliary/scanner/http/wp_mobileedition_file_read.rb          | 1 +
+ modules/auxiliary/scanner/http/wp_nextgen_galley_file_read.rb         | 1 +
+ modules/auxiliary/scanner/http/wp_simple_backup_file_read.rb          | 1 +
+ modules/auxiliary/scanner/http/wp_subscribe_comments_file_read.rb     | 1 +
+ modules/auxiliary/scanner/http/zenworks_assetmanagement_fileaccess.rb | 1 +
+ modules/auxiliary/scanner/http/zenworks_assetmanagement_getconfig.rb  | 1 +
+ modules/auxiliary/scanner/http/zimbra_graphql_brute.rb                | 1 +
+ 11 files changed, 11 insertions(+)
+
+commit 8c060aa8c219183b1982726716b70f79861e69ae
+Author: gargeya <pillai.skht@gmail.com>
+Date:   Fri Dec 18 17:30:35 2026 +0530
+
+    Apply suggestion from @h00die
+    
+    Co-authored-by: h00die <h00die@users.noreply.github.com>
+
+ modules/auxiliary/scanner/snmp/arris_dg950.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit b8fa3ef01fe114111b3690b334f8e53cff1336cd
+Author: gargeya <pillai.skht@gmail.com>
+Date:   Fri Dec 18 17:30:24 2026 +0530
+
+    Apply suggestion from @h00die
+    
+    Co-authored-by: h00die <h00die@users.noreply.github.com>
+
+ modules/auxiliary/scanner/smb/smb_enum_gpp.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit a6498ae637bcb7f61f6d68032e5d73adc87f7bf0
+Author: gargeya <pillai.skht@gmail.com>
+Date:   Fri Dec 18 17:30:14 2026 +0530
+
+    Apply suggestion from @h00die
+    
+    Co-authored-by: h00die <h00die@users.noreply.github.com>
+
+ modules/auxiliary/scanner/scada/moxa_discover.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 898f63e4211aa285fe8aacbc5d27ba4258036fa1
+Author: gargeya <pillai.skht@gmail.com>
+Date:   Fri Dec 18 17:29:59 2026 +0530
+
+    Apply suggestion from @h00die
+    
+    Co-authored-by: h00die <h00die@users.noreply.github.com>
+
+ modules/auxiliary/scanner/rdp/ms12_020_check.rb | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 41acf5c225ade670d99f95aa6a59a84524b30e75
+Author: gargeya <pillai.skht@gmail.com>
+Date:   Fri Dec 18 17:29:49 2026 +0530
+
+    Apply suggestion from @h00die
+    
+    Co-authored-by: h00die <h00die@users.noreply.github.com>
+
+ modules/auxiliary/scanner/postgres/postgres_dbname_flag_injection.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 2b5245e72223ae452b064f059587577ed5e84ea8
+Author: gargeya <pillai.skht@gmail.com>
+Date:   Fri Dec 18 17:27:59 2026 +0530
+
+    Apply suggestion from @h00die
+    
+    Co-authored-by: h00die <h00die@users.noreply.github.com>
+
+ modules/auxiliary/scanner/vnc/vnc_none_auth.rb | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 12c87c66f6db618e769b3a462c69b686db43f865
+Author: gargeya <pillai.skht@gmail.com>
+Date:   Fri Dec 18 17:27:49 2026 +0530
+
+    Apply suggestion from @h00die
+    
+    Co-authored-by: h00die <h00die@users.noreply.github.com>
+
+ modules/auxiliary/scanner/vnc/ard_root_pw.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 6effb0056ff8414ee1b6c44f1d807f419664fe8b
+Author: gargeya <pillai.skht@gmail.com>
+Date:   Fri Dec 18 17:27:40 2026 +0530
+
+    Apply suggestion from @h00die
+    
+    Co-authored-by: h00die <h00die@users.noreply.github.com>
+
+ modules/auxiliary/scanner/vmware/vmware_server_dir_trav.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 82b3704892ca5c97075a862d2fbd7b629c528125
+Author: gargeya <pillai.skht@gmail.com>
+Date:   Fri Dec 18 17:27:28 2026 +0530
+
+    Apply suggestion from @h00die
+    
+    Co-authored-by: h00die <h00die@users.noreply.github.com>
+
+ modules/auxiliary/scanner/telnet/telnet_encrypt_overflow.rb | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 60058916249d8a132caffb3b77adc9c16820ee81
+Author: gargeya <pillai.skht@gmail.com>
+Date:   Fri Dec 18 17:27:08 2026 +0530
+
+    Apply suggestion from @h00die
+    
+    Co-authored-by: h00die <h00die@users.noreply.github.com>
+
+ modules/auxiliary/scanner/snmp/epmp1000_snmp_loot.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 30d6017d4221c9ec504ad6a174c617f875711ec8
+Author: gargeya <pillai.skht@gmail.com>
+Date:   Fri Dec 18 17:26:59 2026 +0530
+
+    Apply suggestion from @h00die
+    
+    Co-authored-by: h00die <h00die@users.noreply.github.com>
+
+ modules/auxiliary/scanner/snmp/cnpilot_r_snmp_loot.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit cfc93bfbf4f618455987ac39d0c30367372d44c6
+Author: gargeya <293017851+gargeya-dev@users.noreply.github.com>
+Date:   Fri Dec 18 14:41:24 2026 +0530
+
+    Add DisclosureDate to non-HTTP scanner batch 4
+    
+    Add sourced DisclosureDate metadata to 11 non-HTTP scanner modules with product-specific CVE references.
+    
+    Signed-off-by: gargeya <293017851+gargeya-dev@users.noreply.github.com>
+
+ modules/auxiliary/scanner/snmp/cnpilot_r_snmp_loot.rb       |  3 ++-
+ modules/auxiliary/scanner/snmp/epmp1000_snmp_loot.rb        |  3 ++-
+ modules/auxiliary/scanner/ssh/ssh_enumusers.rb              |  1 +
+ modules/auxiliary/scanner/ssh/ssh_version.rb                |  8 +++++++-
+ modules/auxiliary/scanner/telnet/telnet_encrypt_overflow.rb | 11 +++++++++--
+ modules/auxiliary/scanner/telnet/telnet_ruggedcom.rb        |  9 +++++----
+ modules/auxiliary/scanner/varnish/varnish_cli_file_read.rb  |  6 ++++++
+ modules/auxiliary/scanner/varnish/varnish_cli_login.rb      |  8 +++++++-
+ modules/auxiliary/scanner/vmware/vmware_server_dir_trav.rb  |  3 ++-
+ modules/auxiliary/scanner/vnc/ard_root_pw.rb                | 10 ++++++++--
+ modules/auxiliary/scanner/vnc/vnc_none_auth.rb              | 12 +++++++++---
+ 11 files changed, 58 insertions(+), 16 deletions(-)
