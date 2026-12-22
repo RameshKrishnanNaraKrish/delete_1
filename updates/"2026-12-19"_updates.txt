@@ -1,0 +1,55 @@
+commit ae1149db1e23c4a1c2b0a0645b72c33bc5f8585c
+Author: Arya Mirani <aryamirani06@gmail.com>
+Date:   Wed Dec 16 02:19:09 2026 +0530
+
+    Cover 1, 2 and 3 pad bytes in the X11 vendor spec
+
+ spec/lib/rex/proto/x11/connect_spec.rb | 19 +++++++++++--------
+ 1 file changed, 11 insertions(+), 8 deletions(-)
+
+commit 128c528e03ec57dd24e476b13caacecc8c857295
+Author: Arya Mirani <aryamirani06@gmail.com>
+Date:   Tue Dec 15 10:50:15 2026 +0530
+
+    Skip the padding after the X11 vendor string
+    
+    The setup reply pads the vendor to a 4-byte boundary. Without skipping
+    it, every field after the vendor was misaligned for vendors like
+    "Sun Microsystems, Inc." or "The VcXsrv Project", so open_x11 showed
+    a wrong resolution or failed with data truncated.
+
+ lib/rex/proto/x11/connect.rb           |  1 +
+ spec/lib/rex/proto/x11/connect_spec.rb | 12 ++++++++++++
+ 2 files changed, 13 insertions(+)
+
+commit f57474fa421334b48cb2fbc948265fa662fd4b90
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Mon Dec 21 12:07:58 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 124 +++++++++++++++++++++++++++++++-----------
+ 1 file changed, 91 insertions(+), 33 deletions(-)
+
+commit 064d7e10916cbb2680196f94856d9daeb7a4ed9a
+Merge: 14b09eff8c 5fd54e4666
+Author: h00die <h00die@github>
+Date:   Mon Dec 21 06:59:18 2026 -0500
+
+    Merge pull request #22393 from gargeya-dev/add-disclosure-date-scanner-non-http-batch6
+    
+    Add DisclosureDate to non-HTTP scanner modules (batch 6)
+
+ modules/auxiliary/scanner/acpp/login.rb                  | 1 +
+ modules/auxiliary/scanner/sap/sap_icm_urlscan.rb         | 1 +
+ modules/auxiliary/scanner/telnet/brocade_enable_login.rb | 8 +++++++-
+ modules/auxiliary/scanner/telnet/telnet_login.rb         | 8 +++++++-
+ modules/auxiliary/scanner/udp/udp_amplification.rb       | 9 +++++++--
+ modules/auxiliary/scanner/upnp/ssdp_amp.rb               | 7 ++++++-
+ modules/auxiliary/scanner/upnp/ssdp_msearch.rb           | 8 +++++++-
+ modules/auxiliary/scanner/vmware/vmauthd_login.rb        | 1 +
+ modules/auxiliary/scanner/vmware/vmware_http_login.rb    | 1 +
+ modules/auxiliary/scanner/vnc/vnc_login.rb               | 8 +++++++-
+ modules/auxiliary/scanner/winrm/winrm_login.rb           | 8 +++++++-
+ modules/auxiliary/scanner/x11/open_x11.rb                | 1 +
+ 12 files changed, 53 insertions(+), 8 deletions(-)
