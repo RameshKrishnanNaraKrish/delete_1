@@ -1,0 +1,183 @@
+commit 29fb4e88e4f687a57608d12faf5fb6c6b4ec64be
+Merge: 2842d4c60a 27dc23f918
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Tue Dec 22 16:42:28 2026 -0700
+
+    Merge pull request #22226 from kjaid0341-creator/test/json-rpc-specs
+    
+    Add unit specs for JSON-RPC and RPC_Base classes (#21518)
+
+ spec/lib/msf/core/rpc/json/client_spec.rb          |  72 +++++++++++
+ .../msf/core/rpc/json/dispatcher_helper_spec.rb    |  46 +++++++
+ spec/lib/msf/core/rpc/json/error_spec.rb           | 139 +++++++++++++++++++++
+ spec/lib/msf/core/rpc/json/response_spec.rb        |  33 +++++
+ .../msf/core/rpc/json/rpc_command_factory_spec.rb  |  33 +++++
+ spec/lib/msf/core/rpc/json/rpc_command_spec.rb     |  57 +++++++++
+ .../lib/msf/core/rpc/json/v1_0/rpc_command_spec.rb |  51 ++++++++
+ spec/lib/msf/core/rpc/v10/rpc_base_spec.rb         |  44 +++++++
+ 8 files changed, 475 insertions(+)
+
+commit 2842d4c60ad9b77d0cc354323528c273a8f2d05d
+Merge: 14c87568e7 609063e0c9
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Tue Dec 22 23:29:57 2026 +0000
+
+    Merge pull request #22389 from jheysel-r7/coderabbit_profile_pause_update
+    
+    Potential .coderabbit.yml updates
+
+ .coderabbit.yaml | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 14c87568e7fb40ea3383e9ba3d0dc63576965a20
+Merge: 4d905aee16 bf8b98baa2
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Tue Dec 22 16:21:03 2026 -0700
+
+    Merge pull request #22104 from VISHNU0906/fix/22101-java-only-exclude-arch-all-payloads
+    
+    Exclude ARCH_ALL/Generic payloads from Java-only exploits
+
+ lib/msf/core/exploit.rb                            |  48 +++++++++
+ .../msf/core/exploit_java_payload_compat_spec.rb   | 120 +++++++++++++++++++++
+ 2 files changed, 168 insertions(+)
+
+commit 4d905aee165f3b24f83331d22c6f28f380ba98e7
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Tue Dec 22 23:12:13 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 55017ff3250bbdcead7f60e06e655de1959dbba2
+Merge: f8526884f9 50723b20cd
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Tue Dec 22 16:03:33 2026 -0700
+
+    Merge pull request #22085 from mjatin2007/fix/sudo-askpass-password-handling
+    
+    post/multi/manage/sudo: Harden askpass password handling
+
+ modules/post/multi/manage/sudo.rb           | 101 ++++++++--
+ spec/modules/post/multi/manage/sudo_spec.rb | 303 ++++++++++++++++++++++++++++
+ 2 files changed, 389 insertions(+), 15 deletions(-)
+
+commit f8526884f9674454049c20b63dee8b83a9e9b2a2
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Tue Dec 22 18:12:02 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 58 ++++++++++++++++++++++++++++++++++++++++++-
+ 1 file changed, 57 insertions(+), 1 deletion(-)
+
+commit c3225062afbc5461828c23d5ef95ee5e153686cb
+Merge: 8be29cecbb 29c77180e6
+Author: h00die <h00die@github>
+Date:   Tue Dec 22 13:02:44 2026 -0500
+
+    Merge pull request #22431 from dreamfarer/fix/exim4-privesc-missing-exe-mixin
+    
+    Fix exim4_deliver_message_priv_esc: add missing Msf::Exploit::EXE mixin
+
+ modules/exploits/linux/local/exim4_deliver_message_priv_esc.rb | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+commit 8be29cecbbe1d1328d1b33034b7c84086e00bb21
+Merge: ea475bd264 c8f67e1758
+Author: Simon Janusz <85949464+sjanusz-r7@users.noreply.github.com>
+Date:   Tue Dec 22 16:40:41 2026 +0000
+
+    Merge pull request #21851 from M4xSec/keycloak-reset-credentials-ato
+    
+    Add Keycloak reset credentials flow account takeover module (CVE-2026-18963)
+
+ .../admin/http/keycloak_reset_credentials_ato.md   | 112 +++++++++
+ .../admin/http/keycloak_reset_credentials_ato.rb   | 263 +++++++++++++++++++++
+ 2 files changed, 375 insertions(+)
+
+commit ea475bd2644e0f3f9b5bc82cafaee5d12b4a804a
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Tue Dec 22 16:35:02 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit c8f67e175835c113cfa0b0c6d434de7b252699d1
+Author: sjanusz-r7 <sjanusz-r7@github>
+Date:   Tue Dec 22 16:26:20 2026 +0000
+
+    Keycloak reset module msftidy changes
+
+ modules/auxiliary/admin/http/keycloak_reset_credentials_ato.rb | 8 ++++++--
+ 1 file changed, 6 insertions(+), 2 deletions(-)
+
+commit fefff34d2947daa9d77583cbb267e8d6679b1b6b
+Merge: 39328e8d8e 933824a164
+Author: h00die <h00die@github>
+Date:   Tue Dec 22 11:26:15 2026 -0500
+
+    Merge pull request #22430 from jaijaiswal-ctrl/fix/21974-scanner-prefixes
+    
+    Remove duplicate target prefix in db2_version
+
+ modules/auxiliary/scanner/db2/db2_version.rb | 10 +++++-----
+ 1 file changed, 5 insertions(+), 5 deletions(-)
+
+commit 22005772fad4023cedf0ea9d90c5758207dcea08
+Author: sjanusz-r7 <sjanusz-r7@github>
+Date:   Tue Dec 22 15:56:29 2026 +0000
+
+    URL and URI changes for Keycloak reset credentials
+
+ .../admin/http/keycloak_reset_credentials_ato.rb         | 16 ++++++++++------
+ 1 file changed, 10 insertions(+), 6 deletions(-)
+
+commit 39328e8d8ea3d509d727a0d997779f2d47ce91b9
+Merge: b6d3e1b482 ae1149db1e
+Author: h00die <h00die@github>
+Date:   Tue Dec 22 10:49:25 2026 -0500
+
+    Merge pull request #22309 from aryamirani/fix-x11-vendor-padding
+    
+    Fixes a bug in the X11 vendor padding parsing
+
+ lib/rex/proto/x11/connect.rb           |  1 +
+ spec/lib/rex/proto/x11/connect_spec.rb | 15 +++++++++++++++
+ 2 files changed, 16 insertions(+)
+
+commit b6d3e1b4823e1b3deb53d564f23772c718884920
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Tue Dec 22 12:37:12 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 54 +++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 54 insertions(+)
+
+commit 92d4e2bcb40c9dd43469981a2c5ff31dabbf7caf
+Merge: f57474fa42 20fd5acbbe
+Author: Simon Janusz <85949464+sjanusz-r7@users.noreply.github.com>
+Date:   Tue Dec 22 12:28:02 2026 +0000
+
+    Merge pull request #21850 from M4xSec/vault-approle-slash-injection
+    
+    Add HashiCorp Vault AppRole templated policy slash injection module (CVE-2026-5006)
+
+ .../vault_approle_metadata_slash_injection.md      | 122 ++++++++++++++++
+ .../vault_approle_metadata_slash_injection.rb      | 158 +++++++++++++++++++++
+ 2 files changed, 280 insertions(+)
+
+commit 20fd5acbbeba458edf864f69c1f8b71c365a5cc0
+Author: sjanusz-r7 <sjanusz-r7@github>
+Date:   Tue Dec 22 11:36:57 2026 +0000
+
+    vault_approle_metadata_slash_injection version check and approle name and mount changes
+
+ .../vault_approle_metadata_slash_injection.md      | 17 +++++++---
+ .../vault_approle_metadata_slash_injection.rb      | 37 +++++++++++++---------
+ 2 files changed, 34 insertions(+), 20 deletions(-)
