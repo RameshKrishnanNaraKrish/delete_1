@@ -1,0 +1,491 @@
+commit 3753e5813d4f3cf87ca580caf563b5339dc368bb
+Merge: fa006434ab c930b63925
+Author: bwatters-r7 <bwatters-r7@github>
+Date:   Wed Dec 23 17:43:40 2026 -0600
+
+    Merge pull request #22429 from talhamalik94/fix/fetch-ftp-check-cert
+    
+    Honor FETCH_CHECK_CERT in FTP fetch commands
+
+ lib/msf/core/payload/adapter/fetch.rb           |  6 ++-
+ spec/lib/msf/core/payload/adapter/fetch_spec.rb | 53 +++++++++++++++++++++++++
+ 2 files changed, 58 insertions(+), 1 deletion(-)
+
+commit fa006434ab112f54cf85e6077a277761bd29c01c
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Wed Dec 23 23:40:25 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 4904e6289b658da700fdc723fdf7dcef9817bd35
+Merge: 8aa7b426b2 91c7443771
+Author: bwatters-r7 <bwatters-r7@github>
+Date:   Wed Dec 23 17:31:37 2026 -0600
+
+    Merge pull request #22471 from adityasharma-wrk/fix/dirtyclone-description-21999
+    
+    Fix DirtyClone module description for CVE-2026-43503
+
+ modules/exploits/linux/local/dirtyclone_cve_2026_43503.rb | 14 ++++++++++++--
+ 1 file changed, 12 insertions(+), 2 deletions(-)
+
+commit 8aa7b426b2280137d74dcba20a95e591e655c172
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Wed Dec 23 23:26:49 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 85b67c27c094ae87fe1b012495551f830645c198
+Merge: a38f82c8a3 b666570d41
+Author: bwatters-r7 <bwatters-r7@github>
+Date:   Wed Dec 23 17:16:52 2026 -0600
+
+    Merge pull request #22469 from ZeroDayFORGE-Lab/fix/awind-autoprecheck
+    
+    Prepend AutoCheck to awind_snmp_exec exploit
+
+ modules/exploits/linux/snmp/awind_snmp_exec.rb | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit a38f82c8a319cbc18e27ddba762fcf9c1f4e3292
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Wed Dec 23 22:12:56 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit eead63e4df3a13d2a24fffa020019224b63fffe0
+Merge: 2b784ea86e 5005079b3f
+Author: bwatters-r7 <bwatters-r7@github>
+Date:   Wed Dec 23 16:04:15 2026 -0600
+
+    Merge pull request #21960 from jheysel-r7/fix/support_ntlmv2_relay
+    
+    Fix Http Relay Server for NTLMv2 Authentication
+
+ .../modules/auxiliary/server/relay/http_to_ldap.md | 49 ++++++++++++++--------
+ .../remote/http_server/relay/ntlm/server_client.rb | 36 ++++++++++++----
+ modules/auxiliary/server/relay/http_to_ldap.rb     |  7 ++--
+ 3 files changed, 63 insertions(+), 29 deletions(-)
+
+commit 91c74437718837a67fc758b1fe58a730397587ba
+Author: adityasharma-wrk <324020993+adityasharma-wrk@users.noreply.github.com>
+Date:   Thu Dec 24 03:19:25 2026 +0530
+
+    Update DirtyClone module description for CVE-2026-43503
+
+ modules/exploits/linux/local/dirtyclone_cve_2026_43503.rb | 14 ++++++++++++--
+ 1 file changed, 12 insertions(+), 2 deletions(-)
+
+commit b666570d417a139626aee737fe14b8058a9b0c3d
+Author: kaushik <kaushik@zerodayforge>
+Date:   Wed Dec 23 15:23:12 2026 -0500
+
+    Prepend AutoCheck to awind_snmp_exec exploit
+
+ modules/exploits/linux/snmp/awind_snmp_exec.rb | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 2b784ea86eae305349fc09b3ab293bf69e757ebd
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Wed Dec 23 20:06:05 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit e6a999d224b6da4397e869513fc7c20f7ec6df77
+Merge: a3bd8a8814 6c8c82fba1
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Wed Dec 23 12:57:35 2026 -0700
+
+    Merge pull request #22258 from Yeagerist0/fix/apple-safari-ftp-lookup-lhost
+    
+    Fix undefined lookup_lhost in apple_safari_ftp_url_cookie_theft
+
+ modules/auxiliary/gather/apple_safari_ftp_url_cookie_theft.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit a3bd8a8814224c07fe29b7809bf602f9999eb86b
+Merge: 74564b0c51 f0b935d5e1
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Wed Dec 23 12:48:46 2026 -0700
+
+    Merge pull request #22257 from Yeagerist0/fix/typo3-winstaller-location-data
+    
+    Fix typo that stops typo3_winstaller_default_enc_keys after one key
+
+ modules/auxiliary/admin/http/typo3_winstaller_default_enc_keys.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 74564b0c51d00c2a7f0b03b2be06ad918eec3f0d
+Merge: a43ebde033 6a6d85e941
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Wed Dec 23 12:44:42 2026 -0700
+
+    Merge pull request #22255 from Yeagerist0/fix/awind-snmp-timeout-nameerror
+    
+    Fix NameError in awind_snmp_exec when the SNMP request fails
+
+ modules/exploits/linux/snmp/awind_snmp_exec.rb | 26 +++++++++++++++-----------
+ 1 file changed, 15 insertions(+), 11 deletions(-)
+
+commit a43ebde033032156c6556406d893400af1a3e60f
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Wed Dec 23 19:30:47 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 60 +++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 60 insertions(+)
+
+commit 6649bb79298bb65f6e9e855cdf0ef85e064b33ea
+Merge: 2c9f4f141e b915f53aac
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Wed Dec 23 12:21:55 2026 -0700
+
+    Merge pull request #22363 from bwatters-r7/exploit/vmware-cve-2026-123903
+    
+    Add VMware vCenter LDAP SASL authentication bypass module
+
+ .../admin/vmware/vcenter_ldap_sasl_auth_bypass.md  | 190 ++++++++++
+ lib/rex/proto/ldap/sasl_srp.rb                     | 132 +++++++
+ .../admin/vmware/vcenter_ldap_sasl_auth_bypass.rb  | 397 ++++++++++++++++++++
+ spec/file_fixtures/ldap/sasl_srp.json              |  14 +
+ spec/lib/rex/proto/ldap/sasl_srp_spec.rb           |  91 +++++
+ .../vmware/vcenter_ldap_sasl_auth_bypass_spec.rb   | 416 +++++++++++++++++++++
+ 6 files changed, 1240 insertions(+)
+
+commit 2c9f4f141ed074efa69e3b48f9c6ba88664bb9c6
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Wed Dec 23 19:20:45 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 95 +++++++++++++++++++++++++++++++++++++++----
+ 1 file changed, 87 insertions(+), 8 deletions(-)
+
+commit 27486d29bdd9684412bcd943aab835dcbe5a4dc4
+Merge: 65bba06394 fd61217c66
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Wed Dec 23 12:11:40 2026 -0700
+
+    Merge pull request #22369 from bwatters-r7/exploit/fortiweb/cve-2026-142383
+    
+    Add FortiWeb authentication bypass and WVS command injection
+
+ .../admin/http/fortinet_fortiweb_create_admin.md   |  96 ++--
+ .../exploit/linux/http/fortinet_fortiweb_rce.md    | 512 ++++++++++++++++++---
+ .../linux/http/fortinet_fortiweb_wvs_rce.md        | 433 +++++++++++++++++
+ lib/msf/core/exploit/remote/http/fortiweb.rb       | 249 ++++++++++
+ lib/msf_autoload.rb                                |   3 +
+ .../admin/http/fortinet_fortiweb_create_admin.rb   | 213 +++++----
+ .../exploits/linux/http/fortinet_fortiweb_rce.rb   |  92 ++--
+ .../linux/http/fortinet_fortiweb_wvs_rce.rb        | 349 ++++++++++++++
+ .../msf/core/exploit/remote/http/fortiweb_spec.rb  | 304 ++++++++++++
+ .../linux/http/fortinet_fortiweb_wvs_rce_spec.rb   | 284 ++++++++++++
+ 10 files changed, 2277 insertions(+), 258 deletions(-)
+
+commit 65bba06394695da015af0e3811ab0ffc638db0e3
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Wed Dec 23 18:42:38 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 84 +++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 84 insertions(+)
+
+commit 70abbd2b6acfa252c4d600856615dec3ccd9469f
+Merge: 517487d2e4 25abe761fa
+Author: Christophe De La Fuente <56716719+cdelafuente-r7@users.noreply.github.com>
+Date:   Wed Dec 23 19:33:00 2026 +0100
+
+    Merge pull request #22212 from jburgess-r7/pr/zimbra-ical-calendar-forgery
+    
+    Add Zimbra iCalendar forgery module (CVE-2026-93627, CVE-2026-93628, CVE-2026-93629)
+
+ .../admin/smtp/zimbra_ical_calendar_forgery.md     | 359 +++++++++++++
+ lib/msf/core/exploit/remote/http/zimbra.rb         |  11 +-
+ .../core/exploit/remote/http/zimbra/calendar.rb    |  52 ++
+ .../exploit/remote/http/zimbra/calendar/event.rb   |  64 +++
+ .../exploit/remote/http/zimbra/calendar/soap.rb    | 186 +++++++
+ lib/msf/core/exploit/remote/http/zimbra/session.rb |  85 +++
+ lib/msf/core/exploit/remote/http/zimbra/smtp.rb    | 236 ++++++++
+ .../admin/smtp/zimbra_ical_calendar_forgery.rb     | 592 +++++++++++++++++++++
+ .../remote/http/zimbra/calendar/event_spec.rb      |  48 ++
+ .../remote/http/zimbra/calendar/soap_spec.rb       | 148 ++++++
+ .../exploit/remote/http/zimbra/calendar_spec.rb    |  40 ++
+ .../exploit/remote/http/zimbra/session_spec.rb     | 201 +++++++
+ .../core/exploit/remote/http/zimbra/smtp_spec.rb   | 349 ++++++++++++
+ .../msf/core/exploit/remote/http/zimbra_spec.rb    |  14 +
+ .../smtp/zimbra_ical_calendar_forgery_spec.rb      | 308 +++++++++++
+ 15 files changed, 2692 insertions(+), 1 deletion(-)
+
+commit 517487d2e4e118aa979897f4c59f3c099c29e4a6
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Wed Dec 23 17:42:24 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit aca1646646c4e32ae911884eca602165f081cd66
+Merge: dca161dec9 04328e0214
+Author: adfoster-r7 <60357436+adfoster-r7@users.noreply.github.com>
+Date:   Wed Dec 23 17:32:35 2026 +0000
+
+    Merge pull request #22464 from ijatin21/fix-f5-apm-regex
+    
+    Fix unescaped dot in f5_bigip_apm_max_sessions regex
+
+ modules/auxiliary/dos/http/f5_bigip_apm_max_sessions.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit dca161dec978cba6c0b0003458e8d657da410219
+Merge: 9030baa758 84faeea6e0
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Wed Dec 23 08:34:16 2026 -0700
+
+    Merge pull request #22056 from svm1048/fix/loot-type-filter
+    
+    Fix loot type filtering for listing and deletion
+
+ lib/msf/ui/console/command_dispatcher/db.rb        |  7 +-
+ .../command_dispatcher/db/loot_integration_spec.rb | 40 ++++++++++++
+ .../ui/console/command_dispatcher/db/loot_spec.rb  | 74 ++++++++++++++++++++++
+ 3 files changed, 119 insertions(+), 2 deletions(-)
+
+commit 04328e021444115eb376cde4f18daf0f689bf141
+Author: Jatin Sharma <ijatin2105@gmail.com>
+Date:   Wed Dec 23 20:55:08 2026 +0530
+
+    Fix unescaped dot in f5_bigip_apm regex
+    
+    Escape the dot in %r{/my\.policy} so it only matches /my.policy
+    instead of any single character between my and policy.
+    
+    Fixes #22462
+
+ modules/auxiliary/dos/http/f5_bigip_apm_max_sessions.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 9030baa758abcc853de40c3e1b1105d81cffbaac
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Wed Dec 23 15:06:47 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 845ff788d9cf14c82c88eaffbc2c1c35634572c2
+Merge: 1c5204956e 29ef02ab79
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Wed Dec 23 07:57:55 2026 -0700
+
+    Merge pull request #22191 from dwelch-r7/fix-enum-drives-output
+    
+    Fix drive enumeration output and native buffer safety
+
+ .../post/windows/gather/forensics/enum_drives.rb   | 14 ++--
+ .../windows/gather/forensics/enum_drives_spec.rb   | 87 ++++++++++++++++++++++
+ 2 files changed, 93 insertions(+), 8 deletions(-)
+
+commit 1c5204956ed868b220e494b8a9136971241667c5
+Merge: 1acfae293f 974764a2bb
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Wed Dec 23 07:51:13 2026 -0700
+
+    Merge pull request #22244 from Yeagerist0/fix/dahua-dvr-nas-credential
+    
+    Fix NoMethodError that drops the NAS FTP credential in dahua_dvr_auth_bypass
+
+ .../scanner/misc/dahua_dvr_auth_bypass.rb          | 38 +++++++++++++++++-----
+ 1 file changed, 29 insertions(+), 9 deletions(-)
+
+commit 1acfae293fe0f29d50d1bb539a3907b8e2541953
+Merge: 5e4f7e33ba 0e5e18e5fa
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Wed Dec 23 07:43:29 2026 -0700
+
+    Merge pull request #22251 from Yeagerist0/fix/forged-ticket-random-session-key
+    
+    Use random bytes for generated forged ticket session keys
+
+ lib/msf/core/exploit/remote/kerberos/ticket.rb       |  2 +-
+ .../msf/core/exploit/remote/kerberos/ticket_spec.rb  | 20 ++++++++++++++++++++
+ 2 files changed, 21 insertions(+), 1 deletion(-)
+
+commit b915f53aac9ec1bda22b01c316f63c4910a2ece6
+Author: bwatters-r7 <bwatters-r7@github>
+Date:   Wed Dec 23 08:38:09 2026 -0600
+
+    Refine vCenter LDAP SASL checks and cleanup recovery
+    
+    Include the CVE in the module name and return Unknown or Safe when the
+    configured principal cannot demonstrate increased directory access.
+    
+    Retry interrupted temporary-account cleanup once on a fresh privileged
+    connection while preserving ownership checks. Add regression coverage
+    and refresh the documentation with live validation output.
+
+ .../admin/vmware/vcenter_ldap_sasl_auth_bypass.md  |  50 +++---
+ .../admin/vmware/vcenter_ldap_sasl_auth_bypass.rb  |  23 ++-
+ .../vmware/vcenter_ldap_sasl_auth_bypass_spec.rb   | 169 +++++++++++++++++++++
+ 3 files changed, 216 insertions(+), 26 deletions(-)
+
+commit 5e4f7e33ba6710b3145ba259ace51254040b2a1f
+Merge: 52d5cf89a2 ee003f9cb2
+Author: Simon Janusz <85949464+sjanusz-r7@users.noreply.github.com>
+Date:   Wed Dec 23 14:34:05 2026 +0000
+
+    Merge pull request #22437 from h00die/x11_fixes
+    
+    x11 library report_note bug
+
+ lib/msf/core/exploit/remote/x11/connect.rb | 2 +-
+ lib/msf/core/exploit/remote/x11/read.rb    | 2 ++
+ 2 files changed, 3 insertions(+), 1 deletion(-)
+
+commit 52d5cf89a2ff90191f83c467617b83a8994bbe15
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Wed Dec 23 14:29:22 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit f64758b3959e68494f2571038a9513267f08bf69
+Merge: fb6c202977 96715b85b5
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Wed Dec 23 07:19:53 2026 -0700
+
+    Merge pull request #22243 from Yeagerist0/fix/smtp-fuzzer-crash-report
+    
+    Fix NameError that hides the crashing input in smtp_fuzzer
+
+ modules/auxiliary/fuzzers/smtp/smtp_fuzzer.rb | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 25abe761fa9c5fae3e3bda518a98cc96e6a116ee
+Author: Jonah Burgess <12751872+Crypto-Cat@users.noreply.github.com>
+Date:   Wed Dec 23 11:11:37 2026 +0000
+
+    Close Zimbra calendar verification sessions
+
+ .../admin/smtp/zimbra_ical_calendar_forgery.md     |   8 +
+ .../exploit/remote/http/zimbra/calendar/soap.rb    |   2 +
+ lib/msf/core/exploit/remote/http/zimbra/session.rb |  85 +++++++++
+ .../admin/smtp/zimbra_ical_calendar_forgery.rb     |  16 +-
+ .../exploit/remote/http/zimbra/session_spec.rb     | 201 +++++++++++++++++++++
+ .../smtp/zimbra_ical_calendar_forgery_spec.rb      | 113 ++++++++++++
+ 6 files changed, 424 insertions(+), 1 deletion(-)
+
+commit fcce8336bc6bd4a7922de1370f6b4a0bddfecc42
+Author: jaijaiswal <jaijaiswal112007@gmail.com>
+Date:   Tue Dec 22 22:49:45 2026 +0530
+
+    Derive SSO domain from base DN in vmware_vcenter_vmdir_auth_bypass
+
+ .../admin/ldap/vmware_vcenter_vmdir_auth_bypass.rb |  16 ++-
+ .../ldap/vmware_vcenter_vmdir_auth_bypass_spec.rb  | 132 +++++++++++++++++++++
+ 2 files changed, 143 insertions(+), 5 deletions(-)
+
+commit 84faeea6e0382fa810743a77c6dc3b03a27dd241
+Author: svm1048 <sv1048@gmail.com>
+Date:   Wed Dec 23 15:28:56 2026 +0530
+
+    Keep PostgreSQL loot specs on the local transactional data service
+
+ .../lib/msf/ui/console/command_dispatcher/db/loot_integration_spec.rb | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+commit fb6c202977dfe9da1e2b07d2a3c6c8a5b2a0ac2b
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Wed Dec 23 00:54:25 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 34 +++++++++++++++++-----------------
+ 1 file changed, 17 insertions(+), 17 deletions(-)
+
+commit 066ee516be37a948207226c56b83072db39578ba
+Merge: f24c7b0209 71e738057b
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Tue Dec 22 17:45:14 2026 -0700
+
+    Merge pull request #22233 from arnavarya001/fix-ruby-udp-sendto
+    
+    Replace deprecated UDP sendto calls
+
+ lib/msf/core/auxiliary/udp_scanner.rb                      |  2 +-
+ lib/msf/core/exploit/remote/wdbrpc_client.rb               | 14 +++++++-------
+ lib/rex/proto/dhcp/server.rb                               |  6 +++---
+ lib/rex/proto/dhcpv6/server.rb                             |  2 +-
+ lib/rex/proto/dns/server.rb                                |  2 +-
+ lib/rex/proto/iax2/client.rb                               |  2 +-
+ lib/rex/proto/ldap/server.rb                               |  2 +-
+ lib/rex/proto/natpmp/packet.rb                             |  4 ++--
+ modules/auxiliary/fuzzers/ntp/ntp_protocol_fuzzer.rb       |  2 +-
+ modules/auxiliary/scanner/ike/cisco_ike_benigncertain.rb   |  2 +-
+ modules/auxiliary/scanner/ipmi/ipmi_dumphashes.rb          |  2 +-
+ .../scanner/jenkins/jenkins_udp_broadcast_enum.rb          |  2 +-
+ modules/auxiliary/scanner/natpmp/natpmp_portscan.rb        |  2 +-
+ modules/auxiliary/scanner/scada/bacnet_l3.rb               |  4 ++--
+ modules/auxiliary/scanner/scada/koyo_login.rb              |  4 ++--
+ modules/auxiliary/scanner/sip/enumerator.rb                |  2 +-
+ modules/auxiliary/scanner/vxworks/wdbrpc_bootline.rb       | 10 +++++-----
+ modules/auxiliary/scanner/vxworks/wdbrpc_version.rb        |  2 +-
+ modules/auxiliary/server/capture/sip.rb                    |  2 +-
+ modules/exploits/multi/upnp/libupnp_ssdp_overflow.rb       |  6 +++---
+ modules/exploits/osx/mdns/upnp_location.rb                 |  2 +-
+ modules/exploits/windows/misc/crosschex_device_bof.rb      |  2 +-
+ modules/post/multi/escalate/metasploit_pcaplog.rb          |  2 +-
+ modules/post/multi/recon/multiport_egress_traffic.rb       |  2 +-
+ spec/lib/msf/base/sessions/modem_spec.rb                   |  4 ++--
+ .../modules/auxiliary/scanner/ipmi/ipmi_dumphashes_spec.rb |  4 ++--
+ 26 files changed, 45 insertions(+), 45 deletions(-)
+
+commit f24c7b0209a90409f4d0e4d30bf62d83700cfa83
+Merge: 6d38fdf9a3 f822a5bb6d
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Tue Dec 22 17:35:28 2026 -0700
+
+    Merge pull request #22241 from Yeagerist0/fix/f5-bigip-apm-final-check
+    
+    Fix NameError in f5_bigip_apm_max_sessions final status check
+
+ modules/auxiliary/dos/http/f5_bigip_apm_max_sessions.rb | 11 +++++++++--
+ 1 file changed, 9 insertions(+), 2 deletions(-)
+
+commit 6d38fdf9a38cc4158caba0e263bf787573af9520
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Wed Dec 23 00:28:56 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 9985742175d2f69877b130f4073519d346e1c54f
+Merge: 29fb4e88e4 e889b037e7
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Tue Dec 22 17:19:33 2026 -0700
+
+    Merge pull request #22236 from Yeagerist0/fix/invoiceninja-check-code
+    
+    Fix NameError in invoiceninja_unauth_rce_cve_2024_55555 check for patched versions
+
+ .../linux/http/invoiceninja_unauth_rce_cve_2024_55555.rb     | 12 +++---------
+ 1 file changed, 3 insertions(+), 9 deletions(-)
