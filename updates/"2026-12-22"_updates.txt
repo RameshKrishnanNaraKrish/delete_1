@@ -1,0 +1,113 @@
+commit d527337f5b756f2d3409e6cdc2c4ce63db264f06
+Merge: a8c77a3d04 2e5d8fa940
+Author: Simon Janusz <85949464+sjanusz-r7@users.noreply.github.com>
+Date:   Thu Dec 24 11:58:55 2026 +0000
+
+    Merge pull request #22285 from cgranleese-r7/fixes-imports
+    
+    Fix arbitrary file write in msf-ws db-import
+
+ .../db_manager/import/metasploit_framework/zip.rb  |   3 +-
+ .../core/web_services/servlet/db_import_servlet.rb |  16 ++-
+ spec/api/db_import_spec.rb                         | 117 +++++++++++++++++++++
+ .../zip_import_confinement_spec.rb                 |  89 ++++++++++++++++
+ 4 files changed, 222 insertions(+), 3 deletions(-)
+
+commit a8c77a3d04d1778fe4d15b1d25c0621a8baaed6b
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Thu Dec 24 01:48:56 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit cb15d5bcb3fd1de576675b8b8543933717bf1e8c
+Merge: 2fca6f1b51 a54bb1d1c7
+Author: bwatters-r7 <bwatters-r7@github>
+Date:   Wed Dec 23 19:39:26 2026 -0600
+
+    Merge pull request #22475 from adityasharma-wrk/fix/add-autocheck-linux-samba
+    
+    Add AutoCheck to linux/samba exploit modules
+
+ modules/exploits/linux/samba/is_known_pipename.rb   | 1 +
+ modules/exploits/linux/samba/lsa_transnames_heap.rb | 1 +
+ modules/exploits/linux/samba/setinfopolicy_heap.rb  | 1 +
+ 3 files changed, 3 insertions(+)
+
+commit 2fca6f1b51c7f1b8bbab45d3f972aef8ce51a136
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Thu Dec 24 00:49:08 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 57 ++++++++++++++++++++++++++++++++++++++++++-
+ 1 file changed, 56 insertions(+), 1 deletion(-)
+
+commit 310f659f332b77e9ef601a25be5f8c11dff86e79
+Merge: e4e765e4df c2e0e98340
+Author: bwatters-r7 <bwatters-r7@github>
+Date:   Wed Dec 23 18:40:27 2026 -0600
+
+    Merge pull request #22399 from VyankateshRohokale/garak-flowise-scanner
+    
+    Add garak_flowise target discovery scanner
+
+ .../auxiliary/scanner/garak/garak_flowise.md       | 197 ++++++++++++
+ modules/auxiliary/scanner/garak/garak_flowise.rb   | 205 ++++++++++++
+ .../auxiliary/scanner/garak/garak_flowise_spec.rb  | 354 +++++++++++++++++++++
+ 3 files changed, 756 insertions(+)
+
+commit a54bb1d1c76d7136e2424db4fc8ed8419a3bb51a
+Author: adityasharma-wrk <324020993+adityasharma-wrk@users.noreply.github.com>
+Date:   Thu Dec 24 06:08:43 2026 +0530
+
+    Add AutoCheck to linux/samba exploit modules
+    
+    Prepend Msf::Exploit::Remote::AutoCheck to the three linux/samba exploit modules that already implement a check method:
+    - modules/exploits/linux/samba/is_known_pipename.rb
+    - modules/exploits/linux/samba/lsa_transnames_heap.rb
+    - modules/exploits/linux/samba/setinfopolicy_heap.rb
+
+ modules/exploits/linux/samba/is_known_pipename.rb   | 1 +
+ modules/exploits/linux/samba/lsa_transnames_heap.rb | 1 +
+ modules/exploits/linux/samba/setinfopolicy_heap.rb  | 1 +
+ 3 files changed, 3 insertions(+)
+
+commit e4e765e4df3e81735d0c6dca5c82230524ff6547
+Merge: 88433a2741 fcce8336bc
+Author: bwatters-r7 <bwatters-r7@github>
+Date:   Wed Dec 23 18:38:37 2026 -0600
+
+    Merge pull request #22460 from jaijaiswal-ctrl/fix/vmware-vcenter-vmdir-custom-domain
+    
+    Derive SSO domain from base DN in vmware_vcenter_vmdir_auth_bypass
+
+ .../admin/ldap/vmware_vcenter_vmdir_auth_bypass.rb |  16 ++-
+ .../ldap/vmware_vcenter_vmdir_auth_bypass_spec.rb  | 132 +++++++++++++++++++++
+ 2 files changed, 143 insertions(+), 5 deletions(-)
+
+commit 88433a27415ffb15c4afd8d5ae9eff694568fddb
+Merge: 04a18aa5eb 19fe60d6db
+Author: bwatters-r7 <bwatters-r7@github>
+Date:   Wed Dec 23 18:15:46 2026 -0600
+
+    Merge pull request #22335 from Yeagerist0/specs/rpc-db-workspace-endpoints
+    
+    Add specs for workspace RPC endpoints
+
+ spec/lib/msf/core/rpc/v10/rpc_db_workspace_spec.rb | 77 ++++++++++++++++++++++
+ 1 file changed, 77 insertions(+)
+
+commit 04a18aa5eb55aa70226ace1e7a563b115aec041c
+Merge: 3753e5813d 25f95a29fd
+Author: bwatters-r7 <bwatters-r7@github>
+Date:   Wed Dec 23 18:08:58 2026 -0600
+
+    Merge pull request #22336 from Yeagerist0/specs/rpc-module-result-endpoints
+    
+    Add specs for module result RPC endpoints
+
+ .../msf/core/rpc/v10/rpc_module_results_spec.rb    | 81 ++++++++++++++++++++++
+ 1 file changed, 81 insertions(+)
