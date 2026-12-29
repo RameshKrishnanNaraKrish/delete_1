@@ -1,0 +1,131 @@
+commit 67c0f6cd7f2e46097edbad94ac7d299ecb8d39b6
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Mon Dec 28 21:47:08 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 16 ++++++++--------
+ 1 file changed, 8 insertions(+), 8 deletions(-)
+
+commit 97e19981b3fe55c29e82945c4337e3da561f1f46
+Merge: 9b56605c20 acea0eda7f
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Mon Dec 28 14:38:30 2026 -0700
+
+    Merge pull request #22304 from Mertbaturg/fix-printer-scanner-duplicate-prefix
+    
+    Remove duplicate target prefixes from printer scanner modules
+
+ modules/auxiliary/scanner/printer/printer_delete_file.rb   | 2 +-
+ modules/auxiliary/scanner/printer/printer_download_file.rb | 2 +-
+ modules/auxiliary/scanner/printer/printer_env_vars.rb      | 2 +-
+ modules/auxiliary/scanner/printer/printer_list_dir.rb      | 2 +-
+ modules/auxiliary/scanner/printer/printer_list_volumes.rb  | 2 +-
+ modules/auxiliary/scanner/printer/printer_ready_message.rb | 2 +-
+ modules/auxiliary/scanner/printer/printer_upload_file.rb   | 2 +-
+ modules/auxiliary/scanner/printer/printer_version_info.rb  | 2 +-
+ 8 files changed, 8 insertions(+), 8 deletions(-)
+
+commit 9b56605c2046c796811bf0c1db1247e6c94bf42f
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Mon Dec 28 19:52:04 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 6a34ccb3ef6eabc7f87f6d344b57431879d9b074
+Merge: f69e0a0226 6a34535ed0
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Mon Dec 28 12:43:37 2026 -0700
+
+    Merge pull request #22295 from aryamirani/fix-udp-scanners-ipv6
+    
+    Send to IPv6 targets in three UDP scanners
+
+ modules/auxiliary/scanner/ike/cisco_ike_benigncertain.rb    | 1 +
+ modules/auxiliary/scanner/tftp/ipswitch_whatsupgold_tftp.rb | 1 +
+ modules/auxiliary/scanner/tftp/netdecision_tftp.rb          | 1 +
+ 3 files changed, 3 insertions(+)
+
+commit f69e0a02264f4b2032f55cf2fadc28a2402dc757
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Mon Dec 28 19:21:23 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit c6d6a85a275710205510bbef63625f03f8fc690e
+Merge: 3630f63daf 90c40f7fcf
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Mon Dec 28 12:12:49 2026 -0700
+
+    Merge pull request #22269 from sjanusz-r7/fix-cleanup-resource-escaping
+    
+    Store user init script in base64 to not evaluate it during the resource script restore
+
+ .../persistence/userinit_mpr_logon_script.rb       | 61 +++++++++++++++++++---
+ 1 file changed, 53 insertions(+), 8 deletions(-)
+
+commit 3630f63daf6a83ac1ba56c8f059d92b9197c8f6f
+Merge: 6df77e1542 4f885fab58
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Mon Dec 28 11:42:31 2026 -0700
+
+    Merge pull request #22283 from l1ve709/fix/http-bodyless-status
+    
+    Treat 204/304 responses as bodyless
+
+ lib/rex/proto/http/client.rb           |  5 ++++
+ lib/rex/proto/http/packet.rb           |  9 ++++++
+ spec/lib/rex/proto/http/client_spec.rb | 34 ++++++++++++++++++++++
+ spec/lib/rex/proto/http/packet_spec.rb | 53 ++++++++++++++++++++++++++++++++++
+ 4 files changed, 101 insertions(+)
+
+commit 6df77e1542d8adfbf92b2788204c05f774f01723
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Mon Dec 28 17:54:18 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 2c5200b7a40bf15f0517d5fc736708714fff693a
+Merge: 52e084d810 71958c459f
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Mon Dec 28 10:45:44 2026 -0700
+
+    Merge pull request #22211 from urvalkheni/fix/open-web-analytics-response-parsing
+    
+    Fix Open Web Analytics version and nonce parsing
+
+ .../exploits/multi/http/open_web_analytics_rce.rb  | 19 +++--
+ .../multi/http/open_web_analytics_rce_spec.rb      | 97 ++++++++++++++++++++++
+ 2 files changed, 107 insertions(+), 9 deletions(-)
+
+commit 52e084d810ca5684dc94115c1ea2aaea1119c194
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Mon Dec 28 16:19:35 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 78a836bd91beed93a0bbdc11b5dc6eafe7816d1f
+Merge: d527337f5b 229114264b
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Mon Dec 28 09:08:44 2026 -0700
+
+    Merge pull request #22234 from arnavarya001/fix-saltstack-salt-lint
+    
+    Fix SaltStack command quoting and glob expansion
+
+ lib/msf/base/sessions/unix_escaping.rb                |  2 +-
+ modules/post/multi/gather/saltstack_salt.rb           | 19 ++++++++++---------
+ spec/lib/msf/base/sessions/command_shell_unix_spec.rb |  5 +++++
+ 3 files changed, 16 insertions(+), 10 deletions(-)
