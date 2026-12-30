@@ -1,0 +1,86 @@
+commit c94bc73cc6f257a87775b388396e4183622d8994
+Author: jenkins-metasploit <jenkins-metasploit@build-production.r7ops.com>
+Date:   Tue Dec 29 18:43:42 2026 +0000
+
+    automatic module_metadata_base.json update
+
+ db/modules_metadata_base.json | 61 +++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 61 insertions(+)
+
+commit ea5b3f584a18b5058de54d57dde76caadb21c7b7
+Merge: b1c5560196 54158b5a2d
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Tue Dec 29 11:35:11 2026 -0700
+
+    Merge pull request #21782 from jvoisin/fgrce
+    
+    Add Forgejo diffpatch git hook RCE exploit (CVE-2026-60004)
+
+ .../multi/http/forgejo_diffpatch_hook_rce.md       | 108 ++++++++
+ .../multi/http/forgejo_diffpatch_hook_rce.rb       | 277 +++++++++++++++++++++
+ 2 files changed, 385 insertions(+)
+
+commit b1c5560196a4906197342129b9d76559eaba6ef0
+Merge: e2374975c1 a98ec7e5f2
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Mon Dec 28 18:15:31 2026 -0700
+
+    Merge pull request #22252 from Yeagerist0/fix/keytab-mit-holes
+    
+    Skip holes and padding when reading MIT keytabs
+
+ lib/rex/proto/kerberos/keytab/krb5_keytab.rb       | 24 ++++++++
+ .../rex/proto/kerberos/keytab/krb5_keytab_spec.rb  | 67 ++++++++++++++++++++++
+ 2 files changed, 91 insertions(+)
+
+commit e2374975c1b17cba4e5750c9fef7a1dc79eeb63a
+Merge: cde19c4c2b b9440025b6
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Mon Dec 28 18:11:21 2026 -0700
+
+    Merge pull request #22314 from aryamirani/fix-tftp-client-duplicate-block
+    
+    Don't write retransmitted TFTP blocks twice
+
+ lib/rex/proto/tftp/client.rb           |  7 ++++-
+ spec/lib/rex/proto/tftp/client_spec.rb | 48 ++++++++++++++++++++++++++++++++++
+ 2 files changed, 54 insertions(+), 1 deletion(-)
+
+commit cde19c4c2b8be6dcb892c500e9597e6432a5febd
+Merge: d2728539a6 a2a03caf7f
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Mon Dec 28 17:15:03 2026 -0700
+
+    Merge pull request #22311 from aryamirani/fix-redis-empty-bulk-string
+    
+    Parse empty RESP bulk strings as empty strings
+
+ lib/msf/core/auxiliary/redis.rb           | 2 +-
+ spec/lib/msf/core/auxiliary/redis_spec.rb | 6 ++++++
+ 2 files changed, 7 insertions(+), 1 deletion(-)
+
+commit d2728539a6e5cb0ce0c4f3afbf62018a4ba65f51
+Merge: 713af8a6af 2854d795d0
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Mon Dec 28 17:09:41 2026 -0700
+
+    Merge pull request #22307 from aryamirani/fix-ipmi-oem-id-byte-order
+    
+    Read the IPMI OEM ID least significant byte first
+
+ lib/rex/proto/ipmi/channel_auth_reply.rb           |  2 +-
+ spec/lib/rex/proto/ipmi/channel_auth_reply_spec.rb | 16 ++++++++++++++++
+ 2 files changed, 17 insertions(+), 1 deletion(-)
+
+commit 713af8a6af1df64e87fba6899a1e402fd6305929
+Merge: 67c0f6cd7f b864230004
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Mon Dec 28 17:03:39 2026 -0700
+
+    Merge pull request #22303 from amshivang/fix/opt-base-regex-anchoring
+    
+    Anchor option regexes to the whole string
+
+ lib/msf/core/opt_base.rb           | 10 ++---
+ spec/lib/msf/core/opt_base_spec.rb | 79 ++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 83 insertions(+), 6 deletions(-)
