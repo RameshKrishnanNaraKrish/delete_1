@@ -1,0 +1,17 @@
+commit 1ec7a389df46320affea6b64283b5c60f0a8cf7e
+Merge: c94bc73cc6 dabb2aa728
+Author: jheysel-r7 <Jack_Heysel@rapid7.com>
+Date:   Wed Dec 30 11:15:50 2026 -0700
+
+    Merge pull request #22229 from sjanusz-r7/fix-web-service-file-deletion
+    
+    Fix loot incorrect file deletion
+
+ app/concerns/mdm/loot/managed_file_cleanup.rb      |  23 +++
+ lib/msf/core/db_manager/loot.rb                    |  16 +-
+ .../documentation/api/v1/loot_api_doc.rb           |  18 ++-
+ lib/msf/core/web_services/servlet/loot_servlet.rb  |  31 +++-
+ lib/msf/util/loot_file.rb                          |  44 ++++++
+ spec/api/loot_spec.rb                              | 168 +++++++++++++++++++++
+ spec/lib/msf/core/db_manager/loot_spec.rb          | 135 +++++++++++++++++
+ 7 files changed, 422 insertions(+), 13 deletions(-)
